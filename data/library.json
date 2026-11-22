@@ -1,7 +1,7 @@
 {
  "updated": "2026-11-18",
  "site": "Dragonfly 3D World News",
- "count": 109,
+ "count": 114,
  "topics": [
   {
    "key": "life-sciences",
@@ -45,6 +45,171 @@
   }
  ],
  "entries": [
+  {
+   "id": "doi:10.7554/elife.111607.2",
+   "title": "鸣禽喙舌协同机制实现灵巧的种子处理",
+   "title_en": "Coordinated beak–tongue mechanics enable dexterous seed manipulation in songbirds",
+   "summary": "鸣禽喙舌协同剥种子研究，CT 数据在 Dragonfly 2022.2 中分割颅骨与上下喙并提取标记点三维位置。",
+   "summary_en": "Songbird heads CT-scanned at the University of Antwerp DynXLab were segmented in Dragonfly 2022.2 (braincase, beaks) to extract 3D marker positions for beak–tongue kinematics.",
+   "url": "https://elifesciences.org/reviewed-preprints/111607",
+   "doi": "10.7554/eLife.111607.2",
+   "date": "2026-11-19",
+   "digest_date": "2026-11-22",
+   "digest_page": "news/2026-11-22.html",
+   "source": "eLife（审稿预印本 v2）",
+   "source_en": "eLife (Reviewed Preprint v2)",
+   "category": "学术论文",
+   "category_en": "Research paper",
+   "tags": [
+    "CT",
+    "生物力学",
+    "分割"
+   ],
+   "tags_en": [
+    "CT",
+    "Biomechanics",
+    "Segmentation"
+   ],
+   "topics": [
+    {
+     "key": "other",
+     "zh": "其他",
+     "en": "Other"
+    }
+   ]
+  },
+  {
+   "id": "doi:10.1038/s41467-026-79421-9",
+   "title": "交错式冷冻等离子 FIB 减薄实现高通量冷冻电子断层成像",
+   "title_en": "Staggered cryo-plasma FIB milling enables high-throughput cryo-ET",
+   "summary": "交错式冷冻等离子 FIB 减薄实现高通量冷冻电子断层成像，断层图用 Dragonfly 2022.2 去噪并以 2.5D U-Net 分割。",
+   "summary_en": "Cryo-plasma FIB staggered milling for high-throughput cryo-ET; yeast tomograms were denoised in Dragonfly 2022.2 (Comet Technologies Canada) and segmented with a custom 2.5D U-Net in Dragonfly.",
+   "url": "https://www.nature.com/articles/s41467-026-79421-9",
+   "doi": "10.1038/s41467-026-79421-9",
+   "date": "2026-11-17",
+   "digest_date": "2026-11-22",
+   "digest_page": "news/2026-11-22.html",
+   "source": "Nature Communications",
+   "source_en": "Nature Communications",
+   "category": "学术论文",
+   "category_en": "Research paper",
+   "tags": [
+    "冷冻电子断层",
+    "FIB",
+    "U-Net"
+   ],
+   "tags_en": [
+    "Cryo-ET",
+    "FIB",
+    "U-Net"
+   ],
+   "topics": [
+    {
+     "key": "other",
+     "zh": "其他",
+     "en": "Other"
+    }
+   ]
+  },
+  {
+   "id": "doi:10.1016/j.isci.2026.118206",
+   "title": "人类筛板区域的 X 射线三维组织学：新的解剖与临床发现",
+   "title_en": "X-ray based 3D histology provides new anatomical and clinical insights into the human cribriform plate region",
+   "summary": "用冷冻增强对比 micro-CT 做人筛板区域三维组织学，在 Dragonfly 中解读灰度值并辅助分析。",
+   "summary_en": "Cryogenic contrast-enhanced micro-CT 3D histology of the human cribriform plate; gray values were interpreted in Dragonfly (Object Research Systems, RRID SCR_025150).",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13782641/",
+   "doi": "10.1016/j.isci.2026.118206",
+   "date": "2026-11-12",
+   "digest_date": "2026-11-22",
+   "digest_page": "news/2026-11-22.html",
+   "source": "iScience",
+   "source_en": "iScience",
+   "category": "学术论文",
+   "category_en": "Research paper",
+   "tags": [
+    "micro-CT",
+    "三维组织学",
+    "解剖"
+   ],
+   "tags_en": [
+    "micro-CT",
+    "3D histology",
+    "Anatomy"
+   ],
+   "topics": [
+    {
+     "key": "life-sciences",
+     "zh": "生命科学",
+     "en": "Life Sciences"
+    }
+   ]
+  },
+  {
+   "id": "doi:10.1242/jcs.265302",
+   "title": "自噬的原位可视化揭示扩张吞噬泡边缘存在囊泡",
+   "title_en": "In situ visualization of autophagy reveals the presence of vesicles at the expanding phagophore rim",
+   "summary": "酵母自噬原位冷冻电子断层研究，膜分割在 Dragonfly 2022.2 中人工校正补全并用于出图。",
+   "summary_en": "Cryo-ET of yeast autophagy; MemBrain membrane segmentations were manually corrected and completed in Dragonfly 2022.2 (Comet Technologies Canada), which was also used for tomogram figures.",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13784400/",
+   "doi": "10.1242/jcs.265302",
+   "date": "2026-11-05",
+   "digest_date": "2026-11-22",
+   "digest_page": "news/2026-11-22.html",
+   "source": "Journal of Cell Science",
+   "source_en": "Journal of Cell Science",
+   "category": "学术论文",
+   "category_en": "Research paper",
+   "tags": [
+    "冷冻电子断层",
+    "细胞生物学",
+    "分割"
+   ],
+   "tags_en": [
+    "Cryo-ET",
+    "Cell biology",
+    "Segmentation"
+   ],
+   "topics": [
+    {
+     "key": "other",
+     "zh": "其他",
+     "en": "Other"
+    }
+   ]
+  },
+  {
+   "id": "doi:10.1098/rspb.2026.0590",
+   "title": "单孔目动物发育揭示哺乳动物中耳与颌演化的祖先机制",
+   "title_en": "Monotreme development reveals ancestral mechanisms of mammalian middle ear and jaw evolution",
+   "summary": "单孔目动物发育研究揭示哺乳动物中耳与颌演化机制，micro-CT 数据在 Dragonfly 中分割重建三维模型。",
+   "summary_en": "Micro-CT scans of monotreme specimens were processed and segmented in Dragonfly (Object Research Systems) to build 3D models of middle ear and jaw development.",
+   "url": "https://europepmc.org/article/PMC/PMC13777463",
+   "doi": "10.1098/rspb.2026.0590",
+   "date": "2026-11-01",
+   "digest_date": "2026-11-22",
+   "digest_page": "news/2026-11-22.html",
+   "source": "Proceedings of the Royal Society B",
+   "source_en": "Proceedings of the Royal Society B",
+   "category": "学术论文",
+   "category_en": "Research paper",
+   "tags": [
+    "micro-CT",
+    "演化",
+    "三维重建"
+   ],
+   "tags_en": [
+    "micro-CT",
+    "Evolution",
+    "3D reconstruction"
+   ],
+   "topics": [
+    {
+     "key": "other",
+     "zh": "其他",
+     "en": "Other"
+    }
+   ]
+  },
   {
    "id": "doi:10.26434/chemrxiv.15012255/v1",
    "title": "抗短路硫化物固态电池：通过锂去润湿抑制锂渗透",
