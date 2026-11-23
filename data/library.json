@@ -1,7 +1,7 @@
 {
  "updated": "2026-11-18",
  "site": "Dragonfly 3D World News",
- "count": 114,
+ "count": 116,
  "topics": [
   {
    "key": "life-sciences",
@@ -45,6 +45,77 @@
   }
  ],
  "entries": [
+  {
+   "id": "doi:10.1038/s41467-026-79093-5",
+   "title": "框架驱动的石膏断层泥脱水脆化路径",
+   "title_en": "A framework-driven pathway to dehydration embrittlement in gypsum fault gouge",
+   "summary": "石膏断层泥脱水脆化的时间分辨 X 射线 CT 研究，用 Dragonfly（ORS）深度学习分割生成掩膜以排除铝滑块。",
+   "summary_en": "Time-resolved X-ray CT of gypsum fault gouge dehydration; deep-learning segmentation in Dragonfly (ORS) generated masks to exclude aluminium sliders before displacement-field analysis.",
+   "url": "https://www.nature.com/articles/s41467-026-79093-5",
+   "doi": "10.1038/s41467-026-79093-5",
+   "date": "2026-11-20",
+   "digest_date": "2026-11-23",
+   "digest_page": "news/2026-11-23.html",
+   "source": "Nature Communications",
+   "source_en": "Nature Communications",
+   "category": "学术论文",
+   "category_en": "Research paper",
+   "tags": [
+    "X-ray CT",
+    "深度学习",
+    "地质"
+   ],
+   "tags_en": [
+    "X-ray CT",
+    "Deep learning",
+    "Geoscience"
+   ],
+   "topics": [
+    {
+     "key": "geoscience-archaeology",
+     "zh": "地球科学与考古",
+     "en": "Geoscience & Archaeology"
+    },
+    {
+     "key": "ai-deep-learning",
+     "zh": "AI 与深度学习",
+     "en": "AI & Deep Learning"
+    }
+   ]
+  },
+  {
+   "id": "doi:10.1098/rsos.261553",
+   "title": "中子与 X 射线 CT 揭示怀俄明莫里森组新的早期分支离龙类",
+   "title_en": "Neutron and X-ray computed tomography reveals new early-branching choristodere from the lower Morrison Formation of Wyoming",
+   "summary": "用中子与 X 射线 CT 研究怀俄明莫里森组新的早期离龙类，SCANCO 扫描的头骨骨块用 Mimics 和 Comet Dragonfly 分割。",
+   "summary_en": "Neutron and X-ray CT of a new early-branching choristodere (Morrison Formation, Wyoming); skull bones from SCANCO scans were segmented in Materialise Mimics and Comet Tech Dragonfly (free license).",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13777434/",
+   "doi": "10.1098/rsos.261553",
+   "date": "2026-11-04",
+   "digest_date": "2026-11-23",
+   "digest_page": "news/2026-11-23.html",
+   "source": "Royal Society Open Science",
+   "source_en": "Royal Society Open Science",
+   "category": "学术论文",
+   "category_en": "Research paper",
+   "tags": [
+    "CT",
+    "古生物",
+    "分割"
+   ],
+   "tags_en": [
+    "CT",
+    "Palaeontology",
+    "Segmentation"
+   ],
+   "topics": [
+    {
+     "key": "geoscience-archaeology",
+     "zh": "地球科学与考古",
+     "en": "Geoscience & Archaeology"
+    }
+   ]
+  },
   {
    "id": "doi:10.7554/elife.111607.2",
    "title": "鸣禽喙舌协同机制实现灵巧的种子处理",
