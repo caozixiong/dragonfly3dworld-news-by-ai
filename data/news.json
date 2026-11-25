@@ -1,6 +1,82 @@
 {
   "days": [
     {
+      "date": "2026-11-25",
+      "count": 3,
+      "page": "news/2026-11-25.html",
+      "items": [
+        {
+          "title": "莱尼燧石三维模型数据集",
+          "title_en": "Rhynie chert in 3D (dataset)",
+          "url": "https://doi.org/10.7488/ds/8231",
+          "doi": "10.7488/ds/8231",
+          "source": "爱丁堡大学 DataShare",
+          "source_en": "University of Edinburgh DataShare",
+          "date": "2026-11-24",
+          "category": "数据集",
+          "category_en": "Dataset",
+          "summary": "莱尼燧石化石三维模型数据集：基于切片图像掩膜，在 Amira 和 Dragonfly 3D World v2025.1 中重建。",
+          "summary_en": "3D models of Rhynie chert fossils reconstructed in Amira and Dragonfly 3D World v2025.1 (Comet Technologies Canada) from masks of cross-sectional images.",
+          "tags": [
+            "古生物",
+            "3D 重建",
+            "数据集"
+          ],
+          "tags_en": [
+            "Palaeontology",
+            "3D reconstruction",
+            "Dataset"
+          ]
+        },
+        {
+          "title": "不完全分隔 III 型内耳畸形的耳病理学：对人工耳蜗植入的意义",
+          "title_en": "Otopathology of Incomplete Partition Type III: Implications for Cochlear Implantation",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13778310/",
+          "doi": "10.1002/lio2.70608",
+          "source": "Laryngoscope Investigative Otolaryngology",
+          "source_en": "Laryngoscope Investigative Otolaryngology",
+          "date": "2026-11-17",
+          "category": "学术论文",
+          "category_en": "Research paper",
+          "summary": "IP-III 型内耳畸形颞骨病理研究，螺旋神经节细胞用 Dragonfly 3D World 2024.1 中训练的 U-Net 深度学习模型计数并定位。",
+          "summary_en": "Temporal bone pathology of IP-III inner ear malformation; spiral ganglion neurons were counted and mapped with a U-Net trained within Dragonfly 3D World 2024.1.",
+          "tags": [
+            "深度学习",
+            "内耳",
+            "分割"
+          ],
+          "tags_en": [
+            "Deep learning",
+            "Inner ear",
+            "Segmentation"
+          ]
+        },
+        {
+          "title": "趋磁细菌的胞内包涵体及其可能的地球化学意义",
+          "title_en": "Intracellular bodies in magnetotactic bacteria and their possible geochemical significance",
+          "url": "https://ojs3.mtak.hu/index.php/foldtanikozlony/article/download/23568/21998",
+          "doi": "10.23928/foldt.kozl.2026.156.3.257",
+          "source": "Földtani Közlöny",
+          "source_en": "Földtani Közlöny",
+          "date": "2026-11-20",
+          "category": "学术论文",
+          "category_en": "Research paper",
+          "summary": "趋磁细菌胞内包涵体（磁小体链、多聚磷酸盐）的电子断层研究，三维可视化使用 Dragonfly 3D 软件。",
+          "summary_en": "Electron tomography of magnetotactic bacteria inclusions (magnetosome chains, polyphosphate); 3D visualization performed with Dragonfly 3D software (Comet Technologies Canada).",
+          "tags": [
+            "电子断层",
+            "微生物",
+            "可视化"
+          ],
+          "tags_en": [
+            "Electron tomography",
+            "Microbiology",
+            "Visualization"
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-11-23",
       "count": 2,
       "page": "news/2026-11-23.html",
@@ -2666,5 +2742,5 @@
     }
   ],
   "site": "Dragonfly 3D World News",
-  "updated": "2026-11-18"
+  "updated": "2026-11-25"
 }
