@@ -1,6 +1,36 @@
 {
   "days": [
     {
+      "date": "2026-11-26",
+      "count": 1,
+      "page": "news/2026-11-26.html",
+      "items": [
+        {
+          "title": "阿尔泰 Khoid Senkher 洞穴犬科粪化石：早期牧业社会中的人与狗",
+          "title_en": "Human-dog dynamics in early herding societies in the ancient Altai: interdisciplinary analysis of a canid coprolite at Khoid Senkher Cave",
+          "url": "https://www.nature.com/articles/s41598-026-71161-6",
+          "doi": "10.1038/s41598-026-71161-6",
+          "source": "Scientific Reports",
+          "source_en": "Scientific Reports",
+          "date": "2026-11-24",
+          "category": "学术论文",
+          "category_en": "Research paper",
+          "summary": "用 Xradia 520 Versa 微 CT 扫描蒙古阿尔泰犬科粪化石，并在 Dragonfly 3D World 2024 中做图像处理和骨碎片分割，结合解剖等方法研究早期牧业社会中人与狗的关系。",
+          "summary_en": "Zeiss Xradia 520 Versa micro-CT scans of a canid coprolite from Khoid Senkher Cave (Mongolian Altai), with image processing and bone-fragment segmentation in Dragonfly 3D World (2024), combined with dissection and other analyses.",
+          "tags": [
+            "古生物",
+            "micro-CT",
+            "分割"
+          ],
+          "tags_en": [
+            "Palaeontology",
+            "micro-CT",
+            "Segmentation"
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-11-25",
       "count": 3,
       "page": "news/2026-11-25.html",
