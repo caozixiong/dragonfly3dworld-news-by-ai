@@ -1,6 +1,59 @@
 {
   "days": [
     {
+      "date": "2026-11-27",
+      "count": 2,
+      "page": "news/2026-11-27.html",
+      "items": [
+        {
+          "title": "纸板结构与形变的多尺度表征：扫描 SAXS 与 X 射线断层成像",
+          "title_en": "Multi-scale characterisation of Paperboard Structure and Deformation via Scanning-SAXS and X-ray Tomography",
+          "url": "https://www.researchsquare.com/article/rs-11610606/v1",
+          "doi": "10.21203/rs.3.rs-11610606/v1",
+          "source": "Research Square（预印本）",
+          "source_en": "Research Square (preprint)",
+          "date": "2026-11-25",
+          "category": "学术论文",
+          "category_en": "Research paper",
+          "summary": "结合扫描 SAXS、X 射线显微 CT 和力学测试研究纸板结构与分层损伤；µXRT 数据的可视化、后处理和纤维分割（全局阈值 + 多切片画笔）在 Dragonfly 3D World 2025.1 中完成。",
+          "summary_en": "Combines scanning-SAXS and X-ray microtomography (µXRT) with mechanical testing to study paperboard structure and layered damage; µXRT visualisation, post-processing and fibre segmentation (global thresholding + multi-slice brush) were done in Dragonfly 3D World 2025.1.",
+          "tags": [
+            "材料",
+            "micro-CT",
+            "分割"
+          ],
+          "tags_en": [
+            "Materials",
+            "micro-CT",
+            "Segmentation"
+          ]
+        },
+        {
+          "title": "鱼腥藻丝状体上动态 Z 环可潜伏数小时",
+          "title_en": "Dynamic Z-rings remain latent for hours along the filaments of the cyanobacterium Anabaena sp.",
+          "url": "https://www.researchsquare.com/article/rs-11576387/v1",
+          "doi": "10.21203/rs.3.rs-11576387/v1",
+          "source": "Research Square（预印本）",
+          "source_en": "Research Square (preprint)",
+          "date": "2026-11-23",
+          "category": "学术论文",
+          "category_en": "Research paper",
+          "summary": "研究丝状蓝藻鱼腥藻中 FtsZ Z 环可潜伏数小时的动态；冷冻荧光与冷冻 FIB-SEM 关联数据用 Dragonfly 软件配准。",
+          "summary_en": "Studies FtsZ Z-ring dynamics along filaments of the cyanobacterium Anabaena; correlative cryo-fluorescence and cryo-FIB-SEM data were aligned using Dragonfly software.",
+          "tags": [
+            "细胞生物",
+            "FIB-SEM",
+            "配准"
+          ],
+          "tags_en": [
+            "Cell biology",
+            "FIB-SEM",
+            "Registration"
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-11-26",
       "count": 1,
       "page": "news/2026-11-26.html",
