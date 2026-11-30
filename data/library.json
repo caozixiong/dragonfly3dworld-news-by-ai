@@ -1,7 +1,7 @@
 {
  "updated": "2026-11-25",
  "site": "Dragonfly 3D World News",
- "count": 122,
+ "count": 123,
  "topics": [
   {
    "key": "life-sciences",
@@ -45,6 +45,49 @@
   }
  ],
  "entries": [
+  {
+   "id": "doi:10.1038/s41598-026-82518-2",
+   "title": "从松质骨与皮质骨结构看 Homo naledi 的足部受力",
+   "title_en": "Insights into foot loading in Homo naledi from trabecular and cortical bone architecture",
+   "summary": "对 Homo naledi 与 OH 8 化石足骨的高分辨 micro-CT 数据，用 Dragonfly 2022.2 的 U-Net 2.5D 深度学习分割松质骨（每个标本单独训练模型），再做全关节面 cHMA 分析以推断足部受力。",
+   "summary_en": "High-resolution micro-CT scans of Homo naledi and OH 8 foot bones were segmented with a U-Net 2.5D deep-learning model in Dragonfly 2022.2 (one model per specimen) before whole-joint cHMA analysis of loading.",
+   "url": "https://www.nature.com/articles/s41598-026-82518-2",
+   "doi": "10.1038/s41598-026-82518-2",
+   "date": "2026-11-28",
+   "digest_date": "2026-11-30",
+   "digest_page": "news/2026-11-30.html",
+   "source": "Scientific Reports",
+   "source_en": "Scientific Reports",
+   "category": "学术论文",
+   "category_en": "Research paper",
+   "tags": [
+    "古生物",
+    "micro-CT",
+    "深度学习分割"
+   ],
+   "tags_en": [
+    "Paleontology",
+    "micro-CT",
+    "Deep-learning segmentation"
+   ],
+   "topics": [
+    {
+     "key": "life-sciences",
+     "zh": "生命科学",
+     "en": "Life Sciences"
+    },
+    {
+     "key": "geoscience-archaeology",
+     "zh": "地球科学与考古",
+     "en": "Geoscience & Archaeology"
+    },
+    {
+     "key": "ai-deep-learning",
+     "zh": "AI 与深度学习",
+     "en": "AI & Deep Learning"
+    }
+   ]
+  },
   {
    "id": "doi:10.21203/rs.3.rs-11610606/v1",
    "title": "纸板结构与形变的多尺度表征：扫描 SAXS 与 X 射线断层成像",
