@@ -1,6 +1,36 @@
 {
   "days": [
     {
+      "date": "2026-12-04",
+      "count": 1,
+      "page": "news/2026-12-04.html",
+      "items": [
+        {
+          "title": "人颞骨螺旋神经节神经元的深度学习定量与映射：SGN 基础模型",
+          "title_en": "A Deep Learning Model for Quantifying and Mapping Human Spiral Ganglion Neurons (SGNs): The SGN Base Model",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.11.10.765481v1",
+          "doi": "10.64898/2026.11.10.765481",
+          "source": "bioRxiv",
+          "source_en": "bioRxiv",
+          "date": "2026-11-27",
+          "category": "学术论文",
+          "category_en": "Research paper",
+          "summary": "麻省眼耳医院/哈佛团队用 Dragonfly 2024.1 在数字化人颞骨切片上手工分割螺旋神经节神经元的细胞核和胞质，作为训练集构建深度学习计数模型，并在 18 个新病例上验证、做三维频率映射。",
+          "summary_en": "A Mass Eye and Ear / Harvard team used Dragonfly 2024.1 to manually segment spiral ganglion neuron nuclei and cytoplasm on digitized human temporal bone slides as training data for a deep-learning SGN quantification model, validated on 18 new cases with 3D frequency mapping.",
+          "tags": [
+            "神经科学",
+            "深度学习",
+            "手工分割"
+          ],
+          "tags_en": [
+            "Neuroscience",
+            "Deep learning",
+            "Manual segmentation"
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-11-30",
       "count": 1,
       "page": "news/2026-11-30.html",

@@ -1,7 +1,7 @@
 {
  "updated": "2026-11-25",
  "site": "Dragonfly 3D World News",
- "count": 123,
+ "count": 124,
  "topics": [
   {
    "key": "life-sciences",
@@ -45,6 +45,49 @@
   }
  ],
  "entries": [
+  {
+   "id": "doi:10.64898/2026.11.10.765481",
+   "title": "人颞骨螺旋神经节神经元的深度学习定量与映射：SGN 基础模型",
+   "title_en": "A Deep Learning Model for Quantifying and Mapping Human Spiral Ganglion Neurons (SGNs): The SGN Base Model",
+   "summary": "麻省眼耳医院/哈佛团队用 Dragonfly 2024.1 在数字化人颞骨切片上手工分割螺旋神经节神经元的细胞核和胞质，作为训练集构建深度学习计数模型，并在 18 个新病例上验证、做三维频率映射。",
+   "summary_en": "A Mass Eye and Ear / Harvard team used Dragonfly 2024.1 to manually segment spiral ganglion neuron nuclei and cytoplasm on digitized human temporal bone slides as training data for a deep-learning SGN quantification model, validated on 18 new cases with 3D frequency mapping.",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.10.765481v1",
+   "doi": "10.64898/2026.11.10.765481",
+   "date": "2026-11-27",
+   "digest_date": "2026-12-04",
+   "digest_page": "news/2026-12-04.html",
+   "source": "bioRxiv",
+   "source_en": "bioRxiv",
+   "category": "学术论文",
+   "category_en": "Research paper",
+   "tags": [
+    "神经科学",
+    "深度学习",
+    "手工分割"
+   ],
+   "tags_en": [
+    "Neuroscience",
+    "Deep learning",
+    "Manual segmentation"
+   ],
+   "topics": [
+    {
+     "key": "life-sciences",
+     "zh": "生命科学",
+     "en": "Life Sciences"
+    },
+    {
+     "key": "ai-deep-learning",
+     "zh": "AI 与深度学习",
+     "en": "AI & Deep Learning"
+    },
+    {
+     "key": "releases-features",
+     "zh": "版本与功能",
+     "en": "Releases & Features"
+    }
+   ]
+  },
   {
    "id": "doi:10.1038/s41598-026-82518-2",
    "title": "从松质骨与皮质骨结构看 Homo naledi 的足部受力",
