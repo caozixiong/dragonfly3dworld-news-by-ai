@@ -1,7 +1,7 @@
 {
  "updated": "2026-11-25",
  "site": "Dragonfly 3D World News",
- "count": 124,
+ "count": 125,
  "topics": [
   {
    "key": "life-sciences",
@@ -45,6 +45,39 @@
   }
  ],
  "entries": [
+  {
+   "id": "doi:10.3389/fendo.2026.1944507",
+   "title": "短期接触宠物店小鼠垫料增加微生物多样性，但不改变骨量",
+   "title_en": "Short-term exposure to bedding from pet store mice induced microbial diversity without altering bone mass",
+   "summary": "实验小鼠接触宠物店小鼠垫料后肠道菌群多样性增加，但骨量没有变化；micro-CT 骨骼用 Otsu 阈值分割，并用 Dragonfly 3D World 的 Bone Analysis Wizard 定量。",
+   "summary_en": "Lab mice exposed to bedding from pet-store mice gained gut microbial diversity but showed no change in bone mass; micro-CT bones were segmented with Otsu thresholding and quantified with the Bone Analysis Wizard in Dragonfly 3D World.",
+   "url": "https://www.frontiersin.org/journals/endocrinology/articles/10.3389/fendo.2026.1944507/full",
+   "doi": "10.3389/fendo.2026.1944507",
+   "date": "2026-12-04",
+   "digest_date": "2026-12-05",
+   "digest_page": "news/2026-12-05.html",
+   "source": "Frontiers in Endocrinology",
+   "source_en": "Frontiers in Endocrinology",
+   "category": "学术论文",
+   "category_en": "Research paper",
+   "tags": [
+    "micro-CT",
+    "骨分析",
+    "内分泌"
+   ],
+   "tags_en": [
+    "micro-CT",
+    "Bone analysis",
+    "Endocrinology"
+   ],
+   "topics": [
+    {
+     "key": "life-sciences",
+     "zh": "生命科学",
+     "en": "Life Sciences"
+    }
+   ]
+  },
   {
    "id": "doi:10.64898/2026.11.10.765481",
    "title": "人颞骨螺旋神经节神经元的深度学习定量与映射：SGN 基础模型",
