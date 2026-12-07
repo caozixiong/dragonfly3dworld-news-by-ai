@@ -1,7 +1,7 @@
 {
- "updated": "2026-11-25",
+ "updated": "2026-12-07",
  "site": "Dragonfly 3D World News",
- "count": 125,
+ "count": 126,
  "topics": [
   {
    "key": "life-sciences",
@@ -45,6 +45,49 @@
   }
  ],
  "entries": [
+  {
+   "id": "doi:10.20935/acadeps8671",
+   "title": "塞浦路斯特罗多斯蛇绿岩中天然氢的潜在赋存",
+   "title_en": "Potential occurrence of natural hydrogen in the Troodos Ophiolite, Cyprus",
+   "summary": "在塞浦路斯特罗多斯蛇绿岩 339 个点位做土壤气体氢（H2）调查，并结合蛇纹岩的岩石磁学与岩相分析；其中一个蛇纹岩岩芯样品做了 4.5 µm 分辨率的 X 射线显微 CT，用 Dragonfly 2024.1 按灰度阈值分割出矿物相和孔隙，并统计各矿物相的体积占比。",
+   "summary_en": "A soil-gas hydrogen (H2) survey at 339 sites across the Troodos Ophiolite, combined with rock-magnetic and petrographic study of serpentinites; one serpentinite core was imaged by X-ray micro-CT at 4.5 µm, and mineral phases and pores were segmented by grayscale thresholding in Dragonfly 2024.1, which also quantified each phase's volume fraction.",
+   "url": "https://doi.org/10.20935/AcadEPS8671",
+   "doi": "10.20935/AcadEPS8671",
+   "date": "2026-11-27",
+   "digest_date": "2026-12-07",
+   "digest_page": "news/2026-12-07.html",
+   "source": "Academia Earth and Planetary Science",
+   "source_en": "Academia Earth and Planetary Science",
+   "category": "学术论文",
+   "category_en": "Research paper",
+   "tags": [
+    "micro-CT",
+    "矿物相分割",
+    "地球科学"
+   ],
+   "tags_en": [
+    "micro-CT",
+    "Mineral phase segmentation",
+    "Earth science"
+   ],
+   "topics": [
+    {
+     "key": "materials-manufacturing",
+     "zh": "材料与制造",
+     "en": "Materials & Manufacturing"
+    },
+    {
+     "key": "geoscience-archaeology",
+     "zh": "地球科学与考古",
+     "en": "Geoscience & Archaeology"
+    },
+    {
+     "key": "releases-features",
+     "zh": "版本与功能",
+     "en": "Releases & Features"
+    }
+   ]
+  },
   {
    "id": "doi:10.3389/fendo.2026.1944507",
    "title": "短期接触宠物店小鼠垫料增加微生物多样性，但不改变骨量",
