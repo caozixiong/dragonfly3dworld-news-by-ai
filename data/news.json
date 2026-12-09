@@ -1,6 +1,36 @@
 {
   "days": [
     {
+      "date": "2026-12-09",
+      "count": 1,
+      "page": "news/2026-12-09.html",
+      "items": [
+        {
+          "title": "前列腺组织的同步辐射相衬 micro-CT",
+          "title_en": "Synchrotron phase contrast micro-CT of prostate tissue",
+          "url": "https://doi.org/10.1038/s41598-026-63283-8",
+          "doi": "10.1038/s41598-026-63283-8",
+          "source": "Scientific Reports",
+          "source_en": "Scientific Reports",
+          "date": "2026-12-08",
+          "category": "学术论文",
+          "category_en": "Research paper",
+          "summary": "研究用基于传播的同步辐射相衬 micro-CT（约 3 µm 分辨率）对福尔马林固定的前列腺组织成像，并与成像后的 H&E 组织学切片及同一样本的扩散张量 MRI 显微成像做对照；三维可视化使用 ORS Dragonfly 3D World 2025.1（二维可视化用 FIJI）。",
+          "summary_en": "Formalin-fixed prostate tissue was imaged by propagation-based synchrotron phase-contrast micro-CT at about 3 µm resolution and compared with post-imaging H&E histology and diffusion-tensor MRI microscopy of the same sample; 3D visualisation was done in ORS Dragonfly 3D World 2025.1 (2D visualisation used FIJI).",
+          "tags": [
+            "micro-CT",
+            "相衬成像",
+            "前列腺"
+          ],
+          "tags_en": [
+            "micro-CT",
+            "Phase-contrast imaging",
+            "Prostate"
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-07",
       "count": 1,
       "page": "news/2026-12-07.html",
@@ -2945,5 +2975,5 @@
     }
   ],
   "site": "Dragonfly 3D World News",
-  "updated": "2026-12-07"
+  "updated": "2026-12-09"
 }
