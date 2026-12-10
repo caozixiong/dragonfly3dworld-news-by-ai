@@ -15,7 +15,7 @@
           "date": "2026-12-08",
           "category": "学术论文",
           "category_en": "Research paper",
-          "summary": "用中断加载 micro-CT 与介观建模研究砂/KelF 复合材料（炸药替代物）在准静态和高应变率压缩下的损伤演化，重建体数据在 ORS Dragonfly 2023.1 中处理与可视化。",
+          "summary": "用中断加载 micro-CT 与介观建模研究砂/KelF 复合材料（含能材料替代物）在准静态和高应变率压缩下的损伤演化，重建体数据在 ORS Dragonfly 2023.1 中处理与可视化。",
           "summary_en": "Ottawa F50 sand/KelF composite cylinders (PBX surrogates) were studied under quasi-static and high-strain-rate compression with interrupted micro-CT and mesoscale modeling; reconstructed volumes were processed and visualized in ORS Dragonfly 2023.1 to track internal damage.",
           "tags": [
             "micro-CT",

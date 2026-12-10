@@ -49,7 +49,7 @@
    "id": "doi:10.1007/s11340-026-01395-y",
    "title": "Ottawa 砂/KelF 复合圆柱的 Micro-CT 表征与介观建模",
    "title_en": "Micro-CT characterization and mesoscale modeling of Ottawa sand/KelF (PCTFE) composite cylinders",
-   "summary": "用中断加载 micro-CT 与介观建模研究砂/KelF 复合材料（炸药替代物）在准静态和高应变率压缩下的损伤演化，重建体数据在 ORS Dragonfly 2023.1 中处理与可视化。",
+   "summary": "用中断加载 micro-CT 与介观建模研究砂/KelF 复合材料（含能材料替代物）在准静态和高应变率压缩下的损伤演化，重建体数据在 ORS Dragonfly 2023.1 中处理与可视化。",
    "summary_en": "Ottawa F50 sand/KelF composite cylinders (PBX surrogates) were studied under quasi-static and high-strain-rate compression with interrupted micro-CT and mesoscale modeling; reconstructed volumes were processed and visualized in ORS Dragonfly 2023.1 to track internal damage.",
    "url": "https://doi.org/10.1007/s11340-026-01395-y",
    "doi": "10.1007/s11340-026-01395-y",
