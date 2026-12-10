@@ -1,6 +1,59 @@
 {
   "days": [
     {
+      "date": "2026-12-10",
+      "count": 2,
+      "page": "news/2026-12-10.html",
+      "items": [
+        {
+          "title": "Ottawa 砂/KelF 复合圆柱的 Micro-CT 表征与介观建模",
+          "title_en": "Micro-CT characterization and mesoscale modeling of Ottawa sand/KelF (PCTFE) composite cylinders",
+          "url": "https://doi.org/10.1007/s11340-026-01395-y",
+          "doi": "10.1007/s11340-026-01395-y",
+          "source": "Experimental Mechanics",
+          "source_en": "Experimental Mechanics",
+          "date": "2026-12-08",
+          "category": "学术论文",
+          "category_en": "Research paper",
+          "summary": "用中断加载 micro-CT 与介观建模研究砂/KelF 复合材料（炸药替代物）在准静态和高应变率压缩下的损伤演化，重建体数据在 ORS Dragonfly 2023.1 中处理与可视化。",
+          "summary_en": "Ottawa F50 sand/KelF composite cylinders (PBX surrogates) were studied under quasi-static and high-strain-rate compression with interrupted micro-CT and mesoscale modeling; reconstructed volumes were processed and visualized in ORS Dragonfly 2023.1 to track internal damage.",
+          "tags": [
+            "micro-CT",
+            "材料力学",
+            "介观建模"
+          ],
+          "tags_en": [
+            "micro-CT",
+            "Materials mechanics",
+            "Mesoscale modeling"
+          ]
+        },
+        {
+          "title": "基底几何决定大肠杆菌生物膜的内部结构与褶皱图案",
+          "title_en": "Substrate geometry determines Escherichia coli biofilm internal architecture and wrinkling pattern",
+          "url": "https://europepmc.org/article/PMC/PMC13847976",
+          "doi": "10.1016/j.bioflm.2026.100414",
+          "source": "Biofilm",
+          "source_en": "Biofilm",
+          "date": "2026-11-20",
+          "category": "学术论文",
+          "category_en": "Research paper",
+          "summary": "研究微杯纹理基底（75–500 µm）上大肠杆菌生物膜的褶皱与内部结构，X 射线 micro-CT 数据用 Dragonfly（ORS）分割。",
+          "summary_en": "E. coli AR3110 biofilms grown on agar with micro-cup textures (75–500 µm) were imaged by live imaging, confocal microscopy and X-ray micro-CT; substrate topography controls wrinkling and internal architecture, and micro-CT stacks were segmented in Dragonfly (ORS).",
+          "tags": [
+            "micro-CT",
+            "生物膜",
+            "图像分割"
+          ],
+          "tags_en": [
+            "micro-CT",
+            "Biofilm",
+            "Segmentation"
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-09",
       "count": 1,
       "page": "news/2026-12-09.html",
