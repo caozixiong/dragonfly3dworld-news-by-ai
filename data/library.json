@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-13",
  "site": "Dragonfly 3D World News",
- "count": 129,
+ "count": 130,
  "topics": [
   {
    "key": "life-sciences",
@@ -45,6 +45,44 @@
   }
  ],
  "entries": [
+  {
+   "id": "doi:10.48550/arxiv.2612.17130",
+   "title": "低模量环氧砂浆井筒封堵的力学行为：极端塑性流动与本构建模",
+   "title_en": "Geomechanical Behavior of Low-Modulus Epoxy Mortar for Wellbore Sealing: Extreme Plastic Flow and Constitutive Modeling",
+   "summary": "研究井筒封堵用低模量环氧砂浆的极端塑性流动与本构模型；X 射线 CT 体数据在 Dragonfly 3D World 2025.1（Comet Technologies Canada）中做孔隙/裂纹分割，并用 OpenPNM 插件提取孔隙网络。",
+   "summary_en": "Low-modulus epoxy mortar for wellbore sealing is studied for extreme plastic flow and constitutive modeling; X-ray CT volumes were segmented for pores and cracks in Dragonfly 3D World 2025.1 (Comet Technologies Canada), with pore networks extracted using the OpenPNM plugin.",
+   "url": "https://arxiv.org/abs/2612.17130",
+   "doi": "10.48550/arXiv.2612.17130",
+   "date": "2026-12-10",
+   "digest_date": "2026-12-13",
+   "digest_page": "news/2026-12-13.html",
+   "source": "arXiv",
+   "source_en": "arXiv",
+   "category": "学术论文",
+   "category_en": "Research paper",
+   "tags": [
+    "X-ray CT",
+    "孔隙网络",
+    "图像分割"
+   ],
+   "tags_en": [
+    "X-ray CT",
+    "Pore network",
+    "Segmentation"
+   ],
+   "topics": [
+    {
+     "key": "materials-manufacturing",
+     "zh": "材料与制造",
+     "en": "Materials & Manufacturing"
+    },
+    {
+     "key": "releases-features",
+     "zh": "版本与功能",
+     "en": "Releases & Features"
+    }
+   ]
+  },
   {
    "id": "doi:10.1007/s11340-026-01395-y",
    "title": "Ottawa 砂/KelF 复合圆柱的 Micro-CT 表征与介观建模",
