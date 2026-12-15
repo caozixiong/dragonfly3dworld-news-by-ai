@@ -1,6 +1,82 @@
 {
   "days": [
     {
+      "date": "2026-12-15",
+      "count": 3,
+      "page": "news/2026-12-15.html",
+      "items": [
+        {
+          "title": "织物基底上的宽频声学换能器",
+          "title_en": "Broadband Acoustic Transducer on a Fabric Substrate",
+          "url": "https://arxiv.org/abs/2612.19544",
+          "doi": "10.48550/arXiv.2612.19544",
+          "source": "arXiv",
+          "source_en": "arXiv",
+          "date": "2026-12-12",
+          "category": "学术论文",
+          "category_en": "Research paper",
+          "summary": "MIT 团队把 PVDF 压电薄膜贴合在 Dyneema 复合织物上，做成纸一样薄的宽频柔性扬声器/麦克风；用 Dragonfly（Object Research Systems）对 micro-CT 投影做滤波反投影重建（约 3 µm 体素）并可视化结构。",
+          "summary_en": "An MIT team laminates PVDF film onto Dyneema composite fabric to make a paper-thin, flexible broadband loudspeaker/microphone; micro-CT projections were reconstructed by filtered back-projection in Dragonfly (Object Research Systems) at about 3 µm voxels for structural visualization.",
+          "tags": [
+            "micro-CT",
+            "三维重建",
+            "柔性电子"
+          ],
+          "tags_en": [
+            "micro-CT",
+            "3D reconstruction",
+            "Flexible electronics"
+          ]
+        },
+        {
+          "title": "趋同的帽贝演化重塑腹足类解剖结构",
+          "title_en": "Convergent limpet evolution remodels gastropod anatomy",
+          "url": "https://doi.org/10.1098/rspb.2026.1147",
+          "doi": "10.1098/rspb.2026.1147",
+          "source": "Proceedings of the Royal Society B",
+          "source_en": "Proceedings of the Royal Society B",
+          "date": "2026-12-02",
+          "category": "学术论文",
+          "category_en": "Research paper",
+          "summary": "作者用覆盖软体动物各主要类群的 114 个 micro-CT 扫描，区分仅在壳形上的“帽贝形态”和连解剖结构一起改变的“帽贝状态”；扫描在 Dragonfly 2025.1（Comet Technologies Canada）中分割并做三维重建。",
+          "summary_en": "Using 114 micro-CT scans across all major molluscan lineages, the authors separate the shell-only limpet form from the full anatomical 'limpet condition'; scans were segmented and 3D-reconstructed in Dragonfly v.2025.1 (Comet Technologies, Canada).",
+          "tags": [
+            "micro-CT",
+            "图像分割",
+            "进化生物学"
+          ],
+          "tags_en": [
+            "micro-CT",
+            "Segmentation",
+            "Evolutionary biology"
+          ]
+        },
+        {
+          "title": "冷冻电子断层揭示细菌接合连接的分子解剖结构",
+          "title_en": "Cryo-electron tomography reveals the molecular anatomy of bacterial conjugative junctions",
+          "url": "https://doi.org/10.64898/2026.12.08.772235",
+          "doi": "10.64898/2026.12.08.772235",
+          "source": "bioRxiv",
+          "source_en": "bioRxiv",
+          "date": "2026-12-10",
+          "category": "学术论文",
+          "category_en": "Research paper",
+          "summary": "用荧光成像、冷冻光电关联和冷冻电子断层观察完整的大肠杆菌接合配对，发现接合位点有紧密的膜连接和外膜融合；断层数据在 Dragonfly 软件中滤波、用神经网络分割并可视化。",
+          "summary_en": "Fluorescence imaging, cryo-CLEM and cryo-ET of intact E. coli mating pairs reveal tight membrane junctions and outer-membrane fusion at conjugation sites; tomograms were filtered, segmented with neural networks and visualized in Dragonfly software.",
+          "tags": [
+            "冷冻电镜",
+            "神经网络分割",
+            "细菌"
+          ],
+          "tags_en": [
+            "Cryo-ET",
+            "Neural-network segmentation",
+            "Bacteria"
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-13",
       "count": 1,
       "page": "news/2026-12-13.html",
@@ -3058,5 +3134,5 @@
     }
   ],
   "site": "Dragonfly 3D World News",
-  "updated": "2026-12-13"
+  "updated": "2026-12-15"
 }
