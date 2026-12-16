@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "site": "Dragonfly 3D World News",
- "count": 133,
+ "count": 135,
  "topics": [
   {
    "key": "life-sciences",
@@ -45,6 +45,77 @@
   }
  ],
  "entries": [
+  {
+   "id": "doi:10.1093/jmammal/gyag112",
+   "title": "描述科罗拉多州西南部新发现的一种哺乳动物（劳亚食虫目，鼩鼱科，鼩鼱属）",
+   "title_en": "Describing a newly discovered mammal (Eulipotyphla, Soricidae, Sorex) from Southwest Colorado",
+   "summary": "作者描述了在科罗拉多州南部圣胡安山区中海拔混交针叶林中发现的一种新鼩鼱（Sorex sp. nov.，属于 S. cinereus 种组）；头骨用 Zeiss Xradia 520 Versa X 射线显微镜扫描，并在 Dragonfly（Object Research Systems，2022.2 版）中做数字分割和形态测量准备。",
+   "summary_en": "The authors describe a new shrew (Sorex sp. nov., S. cinereus group) from mid-elevation mixed coniferous forests in the southern San Juan Mountains, Colorado; skulls were imaged on a Zeiss Xradia 520 Versa X-ray microscope and digitally segmented and prepared for morphometrics in Dragonfly (Object Research Systems, version 2022.2).",
+   "url": "https://doi.org/10.1093/jmammal/gyag112",
+   "doi": "10.1093/jmammal/gyag112",
+   "date": "2026-12-15",
+   "digest_date": "2026-12-16",
+   "digest_page": "news/2026-12-16.html",
+   "source": "Journal of Mammalogy",
+   "source_en": "Journal of Mammalogy",
+   "category": "学术论文",
+   "category_en": "Research paper",
+   "tags": [
+    "X射线显微镜",
+    "图像分割",
+    "哺乳动物形态学"
+   ],
+   "tags_en": [
+    "X-ray microscopy",
+    "Segmentation",
+    "Mammal morphology"
+   ],
+   "topics": [
+    {
+     "key": "life-sciences",
+     "zh": "生命科学",
+     "en": "Life Sciences"
+    },
+    {
+     "key": "releases-features",
+     "zh": "版本与功能",
+     "en": "Releases & Features"
+    }
+   ]
+  },
+  {
+   "id": "doi:10.3390/insects17121304",
+   "title": "钻入弹性真菌组织：危害香菇的大蕈甲幼虫 Dacne picta 的形态与行为适应",
+   "title_en": "Boring into Elastic Fungal Tissue: Morpho-Behavioral Adaptations of the Shiitake-Infesting Beetle Larva, Dacne picta Crotch (Coleoptera: Erotylidae)",
+   "summary": "研究香菇大蕈甲 Dacne picta 幼虫在香菇子实体中钻蛀的形态与行为适应；micro-CT 扫描用 VoxelStudio Recon 重建、用 Dragonfly 2022.2 分割，再导入 Amira 做虫道的三维重建。",
+   "summary_en": "The study examines the morpho-behavioral adaptations of Dacne picta larvae boring tunnels in shiitake fruiting bodies; micro-CT scans were reconstructed with VoxelStudio Recon, segmented in Dragonfly 2022.2, and imported into Amira for 3D reconstruction of the tunnels.",
+   "url": "https://www.mdpi.com/2075-4450/17/12/1304",
+   "doi": "10.3390/insects17121304",
+   "date": "2026-12-14",
+   "digest_date": "2026-12-16",
+   "digest_page": "news/2026-12-16.html",
+   "source": "Insects (MDPI)",
+   "source_en": "Insects (MDPI)",
+   "category": "学术论文",
+   "category_en": "Research paper",
+   "tags": [
+    "micro-CT",
+    "图像分割",
+    "昆虫学"
+   ],
+   "tags_en": [
+    "micro-CT",
+    "Segmentation",
+    "Entomology"
+   ],
+   "topics": [
+    {
+     "key": "other",
+     "zh": "其他",
+     "en": "Other"
+    }
+   ]
+  },
   {
    "id": "doi:10.48550/arxiv.2612.19544",
    "title": "织物基底上的宽频声学换能器",
