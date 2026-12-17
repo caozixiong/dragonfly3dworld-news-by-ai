@@ -1,6 +1,59 @@
 {
   "days": [
     {
+      "date": "2026-12-17",
+      "count": 2,
+      "page": "news/2026-12-17.html",
+      "items": [
+        {
+          "title": "正常与骨关节炎犬股骨头在骺板闭合前后的骨骺骨微结构变化",
+          "title_en": "Shifts in epiphyseal bone micro-architecture upon physeal closure in the normal and osteoarthritic canine femoral head",
+          "url": "https://doi.org/10.1111/joa.70289",
+          "doi": "10.1111/joa.70289",
+          "source": "Journal of Anatomy",
+          "source_en": "Journal of Anatomy",
+          "date": "2026-12-15",
+          "category": "学术论文",
+          "category_en": "Research paper",
+          "summary": "研究犬股骨头骺板闭合前后（健康与骨关节炎）骨骺骨小梁微结构的变化；用 Dragonfly（v.2021.3，Object Research Systems）分离整个骨骺，再分成内外两圈并按解剖象限细分为 8 个感兴趣区（VOI），之后在 Avizo 中分离骨小梁与软骨下骨板，在 CTAn 中做形态计量。",
+          "summary_en": "The study examines changes in epiphyseal trabecular micro-architecture around physeal closure in healthy and osteoarthritic canine femoral heads; the whole epiphysis was isolated in Dragonfly (v.2021.3, Object Research Systems) and divided into two concentric rings and anatomically informed quadrants, giving eight volumes of interest (VOIs), before trabecular and subchondral bone were separated in Avizo and morphometry was done in CTAn.",
+          "tags": [
+            "micro-CT",
+            "图像分割",
+            "骨微结构"
+          ],
+          "tags_en": [
+            "micro-CT",
+            "Segmentation",
+            "Bone micro-architecture"
+          ]
+        },
+        {
+          "title": "各向异性应力下含根土体对潜蚀的抵抗能力",
+          "title_en": "Resistance of rooted soils to suffusion under anisotropic stress",
+          "url": "https://doi.org/10.1680/jgeot.26.00127",
+          "doi": "10.1680/jgeot.26.00127",
+          "source": "Géotechnique",
+          "source_en": "Géotechnique",
+          "date": "2026-12-07",
+          "category": "学术论文",
+          "category_en": "Research paper",
+          "summary": "研究种植香根草的间隙级配土在各向同性、压缩和伸长应力路径下对潜蚀的抵抗能力；试样经 X 射线 CT 扫描，重建后的图像导入 Dragonfly（ORS）做感兴趣区（ROI）提取和相分割，用于分析土壤三维孔隙结构、颗粒组构和根系网络。",
+          "summary_en": "The study measures the resistance of vetiver-rooted gap-graded soils to suffusion along isotropic, compression and extension stress paths; specimens were scanned by X-ray CT, and the reconstructed images were imported into Dragonfly (ORS) for region-of-interest (ROI) extraction and phase segmentation to analyse the 3D pore structure, particle fabric and root network.",
+          "tags": [
+            "X射线CT",
+            "相分割",
+            "岩土工程"
+          ],
+          "tags_en": [
+            "X-ray CT",
+            "Phase segmentation",
+            "Geotechnical engineering"
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-16",
       "count": 2,
       "page": "news/2026-12-16.html",
@@ -3187,5 +3240,5 @@
     }
   ],
   "site": "Dragonfly 3D World News",
-  "updated": "2026-12-16"
+  "updated": "2026-12-17"
 }
