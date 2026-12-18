@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "site": "Dragonfly 3D World News",
- "count": 137,
+ "count": 138,
  "topics": [
   {
    "key": "life-sciences",
@@ -45,6 +45,49 @@
   }
  ],
  "entries": [
+  {
+   "id": "doi:10.1098/rsos.261965",
+   "title": "美国怀俄明州和蒙大拿州下白垩统 Cloverly 与 Kootenai 组的新鳄形类化石材料",
+   "title_en": "New crocodyliform material from the Lower Cretaceous Cloverly and Kootenai formations of Wyoming and Montana, USA",
+   "summary": "报道怀俄明州和蒙大拿州下白垩统 Cloverly 与 Kootenai 组的新鳄形类化石材料，结合系统学分析和骨组织学，认为这些标本多属于 Goniopholididae 或 Pholidosauridae，生长速率与现生密河鳄相当；股骨 micro-CT 扫描序列先在 Fiji 中处理，再导入 Dragonfly（v.2022.1.0.1259，Object Research Systems），从骨骼近似个体发育中心处导出一张横切面用于组织学分析。",
+   "summary_en": "The paper describes new crocodyliform material from the Lower Cretaceous Cloverly and Kootenai formations of Wyoming and Montana and, combining systematics with osteohistology, suggests most of these specimens belong to Goniopholididae or Pholidosauridae and grew at rates on par with extant Alligator mississippiensis; femur micro-CT scan sequences were processed in Fiji and then imported into Dragonfly (v.2022.1.0.1259, Object Research Systems), where a transverse slice from the approximate ontogenetic centre of the bone was exported for histological analysis.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13873423/",
+   "doi": "10.1098/rsos.261965",
+   "date": "2026-12-16",
+   "digest_date": "2026-12-18",
+   "digest_page": "news/2026-12-18.html",
+   "source": "Royal Society Open Science",
+   "source_en": "Royal Society Open Science",
+   "category": "学术论文",
+   "category_en": "Research paper",
+   "tags": [
+    "micro-CT",
+    "古生物学",
+    "骨组织学"
+   ],
+   "tags_en": [
+    "micro-CT",
+    "Palaeontology",
+    "Osteohistology"
+   ],
+   "topics": [
+    {
+     "key": "life-sciences",
+     "zh": "生命科学",
+     "en": "Life Sciences"
+    },
+    {
+     "key": "materials-manufacturing",
+     "zh": "材料与制造",
+     "en": "Materials & Manufacturing"
+    },
+    {
+     "key": "geoscience-archaeology",
+     "zh": "地球科学与考古",
+     "en": "Geoscience & Archaeology"
+    }
+   ]
+  },
   {
    "id": "doi:10.1111/joa.70289",
    "title": "正常与骨关节炎犬股骨头在骺板闭合前后的骨骺骨微结构变化",
