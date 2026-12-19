@@ -1,6 +1,36 @@
 {
   "days": [
     {
+      "date": "2026-12-19",
+      "count": 1,
+      "page": "news/2026-12-19.html",
+      "items": [
+        {
+          "title": "铜绿假单胞菌纤维状黏附素 CdrA 介导生物膜形成的结构基础",
+          "title_en": "Structural basis of biofilm formation mediated by the Pseudomonas aeruginosa fibrillar adhesin CdrA",
+          "url": "https://www.embopress.org/doi/full/10.1038/s44318-026-01011-8",
+          "doi": "10.1038/s44318-026-01011-8",
+          "source": "The EMBO Journal",
+          "source_en": "The EMBO Journal",
+          "date": "2026-12-18",
+          "category": "学术论文",
+          "category_en": "Research paper",
+          "summary": "结合冷冻电镜解析的 CdrA 黏附性 N 端结构与 FIB 铣削样品的冷冻电子断层扫描，构建了铜绿假单胞菌纤维状黏附素 CdrA 的完整天然模型，揭示其远端 ADEPT 结构域是纳米抗体抑制和细菌聚集的关键；在测量纳米抗体偶联金颗粒与细胞膜距离时，用 Dragonfly（Comet Technologies）中自训练的 2.5D U-Net 分割细胞膜。",
+          "summary_en": "Combining a cryo-EM structure of the adhesive N-terminus of CdrA with cryo-electron tomography of FIB-milled specimens, the study builds a complete model of the native Pseudomonas aeruginosa fibrillar adhesin CdrA and identifies its distal ADEPT domain as key to nanobody inhibition and bacterial aggregation; to measure distances between nanobody-conjugated gold particles and the cell membrane, cell membranes were segmented with a self-trained 2.5D U-Net implemented in Dragonfly (Comet Technologies).",
+          "tags": [
+            "冷冻电子断层扫描",
+            "图像分割",
+            "微生物学"
+          ],
+          "tags_en": [
+            "Cryo-ET",
+            "Segmentation",
+            "Microbiology"
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-18",
       "count": 1,
       "page": "news/2026-12-18.html",
@@ -3270,5 +3300,5 @@
     }
   ],
   "site": "Dragonfly 3D World News",
-  "updated": "2026-12-18"
+  "updated": "2026-12-19"
 }
