@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "site": "Dragonfly 3D World News",
- "count": 139,
+ "count": 140,
  "topics": [
   {
    "key": "life-sciences",
@@ -45,6 +45,44 @@
   }
  ],
  "entries": [
+  {
+   "id": "doi:10.1016/j.fochx.2026.104803",
+   "title": "富含 γ-谷维素的米糠硬脂对面团理化、流变及结构特性的影响",
+   "title_en": "Effect of γ-oryzanol-rich rice bran stearin on the physicochemical, rheological, and structural characteristics of dough",
+   "summary": "研究富含 γ-谷维素的米糠硬脂作为植物基黄油替代品对面团理化与结构特性的影响：随 γ-谷维素添加量增加，面团内部组分间的非共价相互作用增强，发酵能力、持气性和孔隙率提高，2.00% 添加组的孔隙率（35.21%）接近黄油组（38.48%）；面团经 micro-CT 扫描并用 VoxelStudio 重建后，用 Dragonfly 软件（version 2022.2.0.1409）计算孔隙率和孔径分布。",
+   "summary_en": "The study examines how γ-oryzanol-enriched rice bran stearin, explored as a plant-based butter alternative, modulates dough physicochemical and structural properties: with higher γ-oryzanol levels, non-covalent interactions among dough components strengthened and fermentation capacity, gas retention and porosity increased, with the porosity of the 2.00% group (35.21%) close to that of the butter group (38.48%); dough was scanned by micro-CT and reconstructed with VoxelStudio, and Dragonfly software (version 2022.2.0.1409) was used to calculate porosity and pore size distribution.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13852306/",
+   "doi": "10.1016/j.fochx.2026.104803",
+   "date": "2026-11-27",
+   "digest_date": "2026-12-20",
+   "digest_page": "news/2026-12-20.html",
+   "source": "Food Chemistry: X",
+   "source_en": "Food Chemistry: X",
+   "category": "学术论文",
+   "category_en": "Research paper",
+   "tags": [
+    "微CT",
+    "孔隙率",
+    "食品科学"
+   ],
+   "tags_en": [
+    "Micro-CT",
+    "Porosity",
+    "Food science"
+   ],
+   "topics": [
+    {
+     "key": "materials-manufacturing",
+     "zh": "材料与制造",
+     "en": "Materials & Manufacturing"
+    },
+    {
+     "key": "releases-features",
+     "zh": "版本与功能",
+     "en": "Releases & Features"
+    }
+   ]
+  },
   {
    "id": "doi:10.1038/s44318-026-01011-8",
    "title": "铜绿假单胞菌纤维状黏附素 CdrA 介导生物膜形成的结构基础",
