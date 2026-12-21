@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "site": "Dragonfly 3D World News",
- "count": 140,
+ "count": 142,
  "topics": [
   {
    "key": "life-sciences",
@@ -45,6 +45,87 @@
   }
  ],
  "entries": [
+  {
+   "id": "doi:10.48550/arxiv.2612.29128",
+   "title": "烧结温度、退火与时效处理对放电等离子烧结 NiTi 合金局部功能与纳米划痕行为的影响",
+   "title_en": "Effect of sintering temperature, post annealing and aging treatment on local functional and nano scratch behavior of spark plasma sintered NiTi alloy",
+   "summary": "捷克科学院物理研究所（FZU）与查理大学团队研究放电等离子烧结（SPS）NiTi 形状记忆合金经不同烧结温度、退火与时效处理后的微观结构与性能；样品用 Zeiss METROTOM 800 微 CT 扫描，重建数据用 Dragonfly 分析，计算 600×600×100 μm 体积内孔隙的球度、空隙体积与孔径分布。",
+   "summary_en": "Researchers from FZU (Institute of Physics of the Czech Academy of Sciences) and Charles University studied the microstructure and properties of spark plasma sintered (SPS) NiTi shape memory alloys after different sintering temperatures, annealing and aging; samples were scanned with a Zeiss METROTOM 800 micro-CT, and the reconstructed data were analyzed with Dragonfly to calculate the sphericity, void volume and pore size distribution of the pores in a 600 × 600 × 100 μm volume.",
+   "url": "https://arxiv.org/abs/2612.29128",
+   "doi": "10.48550/arxiv.2612.29128",
+   "date": "2026-12-17",
+   "digest_date": "2026-12-21",
+   "digest_page": "news/2026-12-21.html",
+   "source": "arXiv",
+   "source_en": "arXiv",
+   "category": "学术论文",
+   "category_en": "Research paper",
+   "tags": [
+    "微CT",
+    "孔隙分析",
+    "材料科学"
+   ],
+   "tags_en": [
+    "Micro-CT",
+    "Porosity analysis",
+    "Materials science"
+   ],
+   "topics": [
+    {
+     "key": "materials-manufacturing",
+     "zh": "材料与制造",
+     "en": "Materials & Manufacturing"
+    },
+    {
+     "key": "releases-features",
+     "zh": "版本与功能",
+     "en": "Releases & Features"
+    }
+   ]
+  },
+  {
+   "id": "doi:10.37558/gec.v31i1.1577",
+   "title": "X 射线成像技术在 Carteia 古罗马殖民地（西班牙加的斯）Cetaria C-XIV 出土钱币组合研究中的应用",
+   "title_en": "Application of X-ray-based imaging techniques to the study of the numismatic assemblage from Cetaria C-XIV in the Roman colony of Carteia (San Roque, Cádiz)",
+   "summary": "加的斯大学、马德里康普顿斯大学与塞维利亚大学（CITIUS）团队对古罗马 Carteia 遗址 Cetaria C-XIV 出土的 7 枚钱币做无损 X 射线检查；样品用 Zeiss Xradia 610 Versa 做 CT，三维重建在配备 Dragonfly 软件的工作站上分析，以识别碳酸盐结壳和腐蚀产物下的内部结构与纹理，评估保存下来的金属核心的完整性。",
+   "summary_en": "Researchers from the University of Cádiz, the Complutense University of Madrid and the University of Seville (CITIUS) examined seven coins from Cetaria C-XIV at the Roman site of Carteia with non-destructive X-ray methods; the coins were CT-scanned with a Zeiss Xradia 610 Versa, and the 3D reconstructions were analyzed on a workstation running Dragonfly software to identify internal structures and textures beneath carbonate crusts and corrosion products and to assess the integrity of the preserved metallic core.",
+   "url": "https://revista.ge-iic.com/index.php/revista/article/view/1577",
+   "doi": "10.37558/gec.v31i1.1577",
+   "date": "2026-12-16",
+   "digest_date": "2026-12-21",
+   "digest_page": "news/2026-12-21.html",
+   "source": "Ge-conservación",
+   "source_en": "Ge-conservación",
+   "category": "学术论文",
+   "category_en": "Research paper",
+   "tags": [
+    "微CT",
+    "文化遗产",
+    "考古"
+   ],
+   "tags_en": [
+    "Micro-CT",
+    "Cultural heritage",
+    "Archaeology"
+   ],
+   "topics": [
+    {
+     "key": "materials-manufacturing",
+     "zh": "材料与制造",
+     "en": "Materials & Manufacturing"
+    },
+    {
+     "key": "geoscience-archaeology",
+     "zh": "地球科学与考古",
+     "en": "Geoscience & Archaeology"
+    },
+    {
+     "key": "metrology-inspection",
+     "zh": "计量与检测",
+     "en": "Metrology & Inspection"
+    }
+   ]
+  },
   {
    "id": "doi:10.1016/j.fochx.2026.104803",
    "title": "富含 γ-谷维素的米糠硬脂对面团理化、流变及结构特性的影响",
