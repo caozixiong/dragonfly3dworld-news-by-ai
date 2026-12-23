@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-23",
  "site": "Dragonfly 3D World News",
- "count": 142,
+ "count": 147,
  "topics": [
   {
    "key": "life-sciences",
@@ -45,6 +45,201 @@
   }
  ],
  "entries": [
+  {
+   "id": "doi:10.26599/jac.2026.9221429",
+   "title": "重编程硅反应路径使 C/C-(Zr,Hf)C-SiC-SiCNWs 复合材料获得优异的力学可靠性和抗烧蚀性能",
+   "title_en": "Reprogramming silicon reaction pathways enables excellent mechanical reliability and superior ablation resistance in C/C-(Zr,Hf)C-SiC-SiCNWs composites",
+   "summary": "研究提出重编程硅反应路径的策略，把部分多余的硅从形成 SiC 中间层转向原位生成 SiC 纳米线，所得 C/C-(Zr,Hf)C-SiC-SiCNWs 复合材料在 2000 °C 下力学性能优异、抗烧蚀性能突出；复合材料的三维物相结构用 Zeiss Xradia 515 Versa 做实验室 X 射线显微 CT（体素约 4 µm），重建图像经降噪和增强对比度后，用 Dragonfly Pro 按灰度差异分割各物相，再据此计算各相体积分数。",
+   "summary_en": "The study proposes reprogramming the silicon reaction pathway so that part of the excess silicon is diverted from forming SiC interlayers toward nucleating SiC nanowires in situ, giving C/C-(Zr,Hf)C-SiC-SiCNWs composites with excellent mechanical performance at 2000 °C and outstanding ablation resistance; the 3D phase architecture was examined by laboratory X-ray micro-CT on a Zeiss Xradia 515 Versa at about 4 µm voxels, and after denoising and contrast enhancement the reconstructed images were segmented into phases by grayscale differences using Dragonfly Pro, after which the volume fractions of the phases were calculated.",
+   "url": "https://doi.org/10.26599/jac.2026.9221429",
+   "doi": "10.26599/jac.2026.9221429",
+   "date": "2026-12-21",
+   "digest_date": "2026-12-23",
+   "digest_page": "news/2026-12-23.html",
+   "source": "Journal of Advanced Ceramics",
+   "source_en": "Journal of Advanced Ceramics",
+   "category": "学术论文",
+   "category_en": "Research paper",
+   "tags": [
+    "微CT",
+    "图像分割",
+    "材料科学"
+   ],
+   "tags_en": [
+    "Micro-CT",
+    "Image segmentation",
+    "Materials science"
+   ],
+   "topics": [
+    {
+     "key": "materials-manufacturing",
+     "zh": "材料与制造",
+     "en": "Materials & Manufacturing"
+    }
+   ]
+  },
+  {
+   "id": "doi:10.3390/app162412641",
+   "title": "澳大利亚同步辐射光源微计算机断层扫描光束线：元素衬度成像",
+   "title_en": "Micro-Computed Tomography Beamline of the Australian Synchrotron: Elemental Contrast Imaging",
+   "summary": "澳大利亚同步辐射光源（ANSTO）介绍其微 CT 光束线上吸收边成像的优化，包括光子能量、单色器带宽和成像参数的选择；在 18.6 keV 和 19.4 keV 采集并重建的体积用 ORS Dragonfly 软件可视化，两者相减得到铌的三维元素衬度。",
+   "summary_en": "The Australian Synchrotron (ANSTO) describes optimization of absorption-edge imaging at its micro-CT beamline, including the choice of photon energy, monochromator bandwidth and imaging parameters; the volumes acquired and reconstructed at 18.6 keV and 19.4 keV were visualized using ORS Dragonfly software, and subtracting one from the other gave the three-dimensional elemental contrast of niobium.",
+   "url": "https://doi.org/10.3390/app162412641",
+   "doi": "10.3390/app162412641",
+   "date": "2026-12-21",
+   "digest_date": "2026-12-23",
+   "digest_page": "news/2026-12-23.html",
+   "source": "Applied Sciences",
+   "source_en": "Applied Sciences",
+   "category": "学术论文",
+   "category_en": "Research paper",
+   "tags": [
+    "同步辐射",
+    "微CT",
+    "三维可视化"
+   ],
+   "tags_en": [
+    "Synchrotron",
+    "Micro-CT",
+    "3D visualization"
+   ],
+   "topics": [
+    {
+     "key": "other",
+     "zh": "其他",
+     "en": "Other"
+    }
+   ]
+  },
+  {
+   "id": "doi:10.1002/advs.79330",
+   "title": "将关节软骨祖细胞来源的微组织与细胞外基质支架结合，构建用于骨软骨缺损修复的结构有序移植物",
+   "title_en": "Integrating Articular Cartilage Progenitor Cell-Derived Microtissues With Extracellular Matrix Scaffolds to Engineer Structurally Organised Grafts for Osteochondral Defect Repair",
+   "summary": "都柏林圣三一学院团队把经 BMP-9 预处理的关节软骨祖细胞微组织融合在脱细胞关节软骨或骨细胞外基质支架上，制成骨软骨移植物，并植入山羊骨软骨缺损；术后 6 个月取出的样本用磷钨酸染色，以 Scanco µCT40 在 15 µm 分辨率下扫描，重建的二维图像堆栈导入 Dragonfly（v2024.1；Comet Technologies, Canada）进行处理，用于观察软骨层和评估修复情况。",
+   "summary_en": "A Trinity College Dublin team fused BMP-9-primed articular cartilage progenitor cell microtissues on decellularized articular cartilage or bone extracellular matrix scaffolds to make osteochondral grafts, which were implanted into caprine osteochondral defects; samples harvested six months after surgery were stained with phosphotungstic acid and scanned on a Scanco µCT40 at 15 µm resolution, and the reconstructed 2D image stacks were imported into Dragonfly (v2024.1; Comet Technologies, Canada) and processed to visualize the cartilage layer and assess repair.",
+   "url": "https://doi.org/10.1002/advs.79330",
+   "doi": "10.1002/advs.79330",
+   "date": "2026-12-20",
+   "digest_date": "2026-12-23",
+   "digest_page": "news/2026-12-23.html",
+   "source": "Advanced Science",
+   "source_en": "Advanced Science",
+   "category": "学术论文",
+   "category_en": "Research paper",
+   "tags": [
+    "微CT",
+    "生物医学",
+    "组织工程"
+   ],
+   "tags_en": [
+    "Micro-CT",
+    "Biomedical",
+    "Tissue engineering"
+   ],
+   "topics": [
+    {
+     "key": "life-sciences",
+     "zh": "生命科学",
+     "en": "Life Sciences"
+    },
+    {
+     "key": "releases-features",
+     "zh": "版本与功能",
+     "en": "Releases & Features"
+    }
+   ]
+  },
+  {
+   "id": "doi:10.1038/s41467-026-81144-w",
+   "title": "机器学习引导的空间组学用于组织尺度的细胞类型特异性结构发现",
+   "title_en": "Machine learning-guided spatial omics for tissue-scale discovery of cell-type-specific architectures",
+   "summary": "研究提出一套空间组学框架，把多重蛋白和 RNA 成像与可解释机器学习结合，在雄性小鼠脑中以约 260 nm 的亚细胞分辨率分析约 37 万个细胞；方法部分说明 Imaris、ImageJ 和 Dragonfly 用于渲染图像，细胞核分割的准确性则通过在 ImageJ 或 ORS Dragonfly 中把原始 DAPI 图像与对应的分割掩膜叠加来评估。",
+   "summary_en": "The study presents a spatial omics framework that combines multiplexed protein and RNA imaging with explainable machine learning, profiling about 370,000 cells in male mouse brain at a subcellular resolution of about 260 nm; the methods note that Imaris, ImageJ and Dragonfly were used for rendering the figures, and that segmentation accuracy was evaluated by overlaying raw DAPI images with their corresponding segmentation masks in ImageJ or ORS Dragonfly.",
+   "url": "https://doi.org/10.1038/s41467-026-81144-w",
+   "doi": "10.1038/s41467-026-81144-w",
+   "date": "2026-12-18",
+   "digest_date": "2026-12-23",
+   "digest_page": "news/2026-12-23.html",
+   "source": "Nature Communications",
+   "source_en": "Nature Communications",
+   "category": "学术论文",
+   "category_en": "Research paper",
+   "tags": [
+    "显微成像",
+    "空间组学",
+    "图像分割"
+   ],
+   "tags_en": [
+    "Microscopy",
+    "Spatial omics",
+    "Image segmentation"
+   ],
+   "topics": [
+    {
+     "key": "life-sciences",
+     "zh": "生命科学",
+     "en": "Life Sciences"
+    },
+    {
+     "key": "ai-deep-learning",
+     "zh": "AI 与深度学习",
+     "en": "AI & Deep Learning"
+    }
+   ]
+  },
+  {
+   "id": "doi:10.1021/acsearthspacechem.6c00147",
+   "title": "克拉里昂-克利珀顿区深海铁锰结核的多尺度表征",
+   "title_en": "Multiscale Characterization of a Deep-Sea Ferromanganese Nodule from the Clarion-Clipperton Zone",
+   "summary": "橡树岭国家实验室等团队结合 LA-ICP-TOF-MS、拉曼光谱、扫描电镜和 X 射线显微断层扫描，研究一块 20 世纪 70 年代采集的克拉里昂-克利珀顿区深海铁锰结核；X 射线显微断层扫描在 Zeiss Xradia Versa 520 上完成，体素 15.37 µm，数据用 Dragonfly PRO（2022.2 版）的深度学习辅助分割处理和分析，分割出的孔隙和裂纹合计得到 5.33 vol% 的总孔隙率。",
+   "summary_en": "Researchers including a team from Oak Ridge National Laboratory combined LA-ICP-TOF-MS, Raman spectroscopy, scanning electron microscopy and X-ray microtomography to characterize a deep-sea ferromanganese nodule from the Clarion-Clipperton Zone collected in the 1970s; the X-ray microtomography was done on a Zeiss Xradia Versa 520 at a voxel size of 15.37 µm, and the data were processed and analyzed using deep learning-assisted segmentation in Dragonfly PRO (version 2022.2), with the segmented pores and cracks giving a total porosity of 5.33 vol%.",
+   "url": "https://doi.org/10.1021/acsearthspacechem.6c00147",
+   "doi": "10.1021/acsearthspacechem.6c00147",
+   "date": "2026-11-13",
+   "digest_date": "2026-12-23",
+   "digest_page": "news/2026-12-23.html",
+   "source": "ACS Earth and Space Chemistry",
+   "source_en": "ACS Earth and Space Chemistry",
+   "category": "学术论文",
+   "category_en": "Research paper",
+   "tags": [
+    "微CT",
+    "深度学习分割",
+    "地质"
+   ],
+   "tags_en": [
+    "Micro-CT",
+    "Deep learning segmentation",
+    "Geoscience"
+   ],
+   "topics": [
+    {
+     "key": "life-sciences",
+     "zh": "生命科学",
+     "en": "Life Sciences"
+    },
+    {
+     "key": "materials-manufacturing",
+     "zh": "材料与制造",
+     "en": "Materials & Manufacturing"
+    },
+    {
+     "key": "geoscience-archaeology",
+     "zh": "地球科学与考古",
+     "en": "Geoscience & Archaeology"
+    },
+    {
+     "key": "ai-deep-learning",
+     "zh": "AI 与深度学习",
+     "en": "AI & Deep Learning"
+    },
+    {
+     "key": "releases-features",
+     "zh": "版本与功能",
+     "en": "Releases & Features"
+    }
+   ]
+  },
   {
    "id": "doi:10.48550/arxiv.2612.29128",
    "title": "烧结温度、退火与时效处理对放电等离子烧结 NiTi 合金局部功能与纳米划痕行为的影响",
