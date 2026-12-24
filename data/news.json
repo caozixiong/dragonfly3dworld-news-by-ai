@@ -1,6 +1,105 @@
 {
   "days": [
     {
+      "date": "2026-12-24",
+      "count": 4,
+      "page": "news/2026-12-24.html",
+      "items": [
+        {
+          "title": "ATG2A 在自噬体形成过程中与 RAB1A 和 ARFGAP1 阳性膜相互作用",
+          "title_en": "ATG2A interacts with RAB1A and ARFGAP1 positive membranes during autophagosome biogenesis",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13899234/",
+          "doi": "10.7554/eLife.107316",
+          "source": "eLife",
+          "source_en": "eLife",
+          "date": "2026-12-23",
+          "category": "学术论文",
+          "category_en": "Research paper",
+          "summary": "研究结合邻近标记和多种荧光显微成像，发现人源 ATG2A 在自噬体形成过程中定位于高尔基体以外的 ARFGAP1 斑点，并与 RAB1A 复合物结合，而 RAB1 对自噬是必需的。作者用关联光镜与聚焦离子束扫描电镜（CLEM-FIB-SEM）以 7 nm 各向同性体素采集细胞体积，图像经 Atlas 5 对齐导出后，用 ORS 的 DragonFly Pro 软件进一步处理和分割，三维重建出 GFP-ATG2A 阳性的细管状膜及其邻近的内质网结构。",
+          "summary_en": "Using proximity labeling and a range of fluorescence microscopy techniques, the study shows that human ATG2A localizes to extra-Golgi ARFGAP1 puncta during autophagosome biogenesis and engages a RAB1A complex, while RAB1 is essential for autophagy. The authors acquired cell volumes by correlative light and focused ion beam scanning electron microscopy (CLEM-FIB-SEM) at an isotropic resolution of 7 nm per voxel; after alignment and export with Atlas 5, the images were further processed and segmented with DragonFly Pro software from ORS to reconstruct the thin tubular GFP-ATG2A-positive membranes and adjacent ER structures in 3D.",
+          "tags": [
+            "FIB-SEM",
+            "三维分割",
+            "细胞生物学"
+          ],
+          "tags_en": [
+            "FIB-SEM",
+            "3D segmentation",
+            "Cell biology"
+          ]
+        },
+        {
+          "title": "多尺度表面结构增强蛾类信息素的释放",
+          "title_en": "Multi-scale surface structures enhance pheromone emission by moths",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13895889/",
+          "doi": "10.1098/rsif.2026.0578",
+          "source": "Journal of the Royal Society Interface",
+          "source_en": "Journal of the Royal Society Interface",
+          "date": "2026-12-23",
+          "category": "学术论文",
+          "category_en": "Research paper",
+          "summary": "研究以家蚕（Bombyx mori）为模型，结合透射电镜和冷冻 FIB-SEM 成像，分析信息素腺表面的纳米通道网络；约一百万根与这些通道相连的表面棘刺能固定数阿升到数十阿升的信息素液滴，从而增大暴露在空气中的表面积。2518 层冷冻 FIB-SEM 图像的全部处理和分割都在 Dragonfly 2024.1（Object Research Systems）中完成：先用 SSD 方法对齐，再去条纹、降噪和裁剪，用 Segmentation Wizard 训练深度学习模型分割通道网络、角质层、组织与背景，生成厚度网格，并用 Movie Maker 制作动画。",
+          "summary_en": "Using the silk moth Bombyx mori as a model and combining TEM with cryo FIB-SEM imaging, the study examines the nanochannel network at the surface of the pheromone gland; about a million surface spines connected to these channels pin pheromone droplets of several to tens of attolitres, maximizing the surface exposed to air. All processing and segmentation of the 2518-image cryo FIB-SEM stack was done in Dragonfly version 2024.1 (Object Research Systems): the stack was aligned with the SSD method, destriped, denoised and cropped, a deep learning model trained in the Segmentation Wizard segmented the channel network, cuticle layer, tissue and background, a thickness mesh was generated, and videos were created with Movie Maker.",
+          "tags": [
+            "冷冻 FIB-SEM",
+            "深度学习分割",
+            "昆虫学"
+          ],
+          "tags_en": [
+            "Cryo FIB-SEM",
+            "Deep learning segmentation",
+            "Entomology"
+          ]
+        },
+        {
+          "title": "含麦卢卡油壳聚糖纳米颗粒的牙周生物凝胶的初步体内评价",
+          "title_en": "Preliminary In Vivo Evaluation of a Periodontal Biogel Incorporating Mānuka Oil-Loaded Chitosan Nanoparticles",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13888984/",
+          "doi": "10.1002/adhm.72008",
+          "source": "Advanced Healthcare Materials",
+          "source_en": "Advanced Healthcare Materials",
+          "date": "2026-11-25",
+          "category": "学术论文",
+          "category_en": "Research paper",
+          "summary": "研究在结扎诱导的大鼠牙周炎模型中，评估含麦卢卡油及 β-三酮壳聚糖纳米颗粒的羧甲基纤维素生物凝胶的灭菌效果和初步体内疗效，并用显微 CT、组织学、TRAP 染色、CD45 免疫组化和 16S rRNA 测序评价。Neoscan N80 显微 CT 的重建数据导入 Dragonfly 3D World 2024.1 做三维可视化，并沿颊侧牙根中部测量釉牙骨质界（CEJ）到牙槽骨的距离；结果显示麦卢卡油纳米颗粒凝胶组的 CEJ-牙槽骨距离小于商品对照 CURAPROX 组。",
+          "summary_en": "In a ligature-induced rat periodontitis model, the study evaluated the sterilization and preliminary in vivo effects of a carboxymethyl cellulose biogel incorporating mānuka oil- and β-triketone-loaded chitosan nanoparticles, assessed by micro-CT, histology, TRAP staining, CD45 immunohistochemistry and 16S rRNA sequencing. Reconstructions from a Neoscan N80 micro-CT were imported into Dragonfly 3D World version 2024.1 for 3D visualization, and the distance from the cementoenamel junction (CEJ) to the alveolar bone was measured along the mid-buccal root; the mānuka oil-loaded nanoparticle gel showed a lower CEJ-to-alveolar bone distance than the commercial CURAPROX control.",
+          "tags": [
+            "显微 CT",
+            "牙周病学",
+            "三维测量"
+          ],
+          "tags_en": [
+            "Micro-CT",
+            "Periodontology",
+            "3D measurement"
+          ]
+        },
+        {
+          "title": "前交叉韧带损伤后关节腔注射透明质酸水凝胶载 P6 肽：小鼠创伤后骨关节炎模型中的全身细胞因子与骨软骨结局",
+          "title_en": "Intra-articular delivery of P6 peptide in hyaluronic acid hydrogel following anterior cruciate ligament injury: Systemic cytokine and osteochondral outcomes in a mouse post-traumatic osteoarthritis model",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13882498/",
+          "doi": "10.1016/j.ocarto.2026.100908",
+          "source": "Osteoarthritis and Cartilage Open",
+          "source_en": "Osteoarthritis and Cartilage Open",
+          "date": "2026-11-27",
+          "category": "学术论文",
+          "category_en": "Research paper",
+          "summary": "研究在小鼠非侵入性前交叉韧带断裂模型中，比较关节腔注射透明质酸水凝胶加 P6 肽与单用透明质酸的效果，4 周和 12 周时评估全身细胞因子、显微 CT、骨赘、组织形态学和免疫组化指标；结论是 P6 肽相比单用透明质酸没有表现出一致的额外获益。补充方法写明，股骨和胫骨髁在 Dragonfly（2024.1 版，Object Research Systems）中分割；骨赘分析用 Dragonfly 中的深度学习模型生成股骨和胫骨掩膜，从全部矿化组织掩膜中减去，再把剩余结构分成独立对象并以 10,000 体素为下限筛选，用 Dragonfly 的三维直方图分析汇总对象体积，并测量平均 Feret 直径。",
+          "summary_en": "In a mouse model of non-invasive anterior cruciate ligament rupture, the study compared intra-articular hyaluronic acid hydrogel plus the P6 peptide with hyaluronic acid alone, assessing systemic cytokines, micro-CT, osteophytes, histomorphometry and immunohistochemistry at 4 and 12 weeks; HA + P6 did not show a consistent added benefit over HA alone. The supplementary methods state that the femoral and tibial condyles were segmented in Dragonfly (v2024.1; Object Research Systems); for osteophyte analysis, deep learning models in Dragonfly generated femoral and tibial masks that were subtracted from the mask of all mineralized tissue, after which residual structures were separated into objects and filtered with a 10,000-voxel cutoff, with object volumes summarized by Dragonfly 3D Histogram Analysis and mean Feret diameters measured.",
+          "tags": [
+            "显微 CT",
+            "深度学习分割",
+            "骨关节炎"
+          ],
+          "tags_en": [
+            "Micro-CT",
+            "Deep learning segmentation",
+            "Osteoarthritis"
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-23",
       "count": 5,
       "page": "news/2026-12-23.html",
@@ -3505,5 +3604,5 @@
     }
   ],
   "site": "Dragonfly 3D World News",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
 }
