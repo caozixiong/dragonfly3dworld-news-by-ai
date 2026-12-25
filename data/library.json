@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "site": "Dragonfly 3D World News",
- "count": 151,
+ "count": 154,
  "topics": [
   {
    "key": "life-sciences",
@@ -45,6 +45,120 @@
   }
  ],
  "entries": [
+  {
+   "id": "url:https://comet.tech/dragonfly/blog/dragonfly-2026-year-in-review",
+   "title": "2026 年的 Dragonfly：庆祝十年创新并展望未来",
+   "title_en": "Dragonfly in 2026: Celebrating a Decade of Innovation and Looking Ahead",
+   "summary": "Comet Dragonfly 官方博客发布 2026 年度回顾，庆祝 Dragonfly 推出十周年。文中回顾了 Publication Spotlights、3 月对马克斯·普朗克胶体与界面研究所 Emeline Raguin 博士的 In the Lab 访谈、在密尔沃基 M&M 2026 上首次公开 3D World 2027 并于 10 月正式发布、9 月底在蒙特利尔举办的首次 Dragonfly Summit，以及 Session Viewer 和 Dragonfly 3D View 等产品进展，并展望 2027 年，包括 2027 年 8 月 2 日至 5 日在匹兹堡举行的 M&M。",
+   "summary_en": "The official Comet Dragonfly blog published a 2026 year-in-review celebrating Dragonfly's 10th anniversary. It looks back on Publication Spotlights, a March In the Lab interview with Dr. Emeline Raguin of the Max Planck Institute of Colloids and Interfaces, the unveiling of 3D World 2027 at M&M 2026 in Milwaukee and its official release in October, the first Dragonfly Summit in Montreal at the end of September, and product developments including Session Viewer and Dragonfly 3D View, and looks ahead to 2027, including M&M in Pittsburgh on August 2–5, 2027.",
+   "url": "https://comet.tech/dragonfly/blog/dragonfly-2026-year-in-review",
+   "doi": null,
+   "date": "2026-12-24",
+   "digest_date": "2026-12-25",
+   "digest_page": "news/2026-12-25.html",
+   "source": "Dragonfly 官方博客（Comet Technologies Canada）",
+   "source_en": "Dragonfly official blog (Comet Technologies Canada)",
+   "category": "官方动态",
+   "category_en": "Official update",
+   "tags": [
+    "年度回顾",
+    "十周年",
+    "Dragonfly 3D World 2027"
+   ],
+   "tags_en": [
+    "Year in review",
+    "10th anniversary",
+    "Dragonfly 3D World 2027"
+   ],
+   "topics": [
+    {
+     "key": "releases-features",
+     "zh": "版本与功能",
+     "en": "Releases & Features"
+    },
+    {
+     "key": "official",
+     "zh": "官方动态",
+     "en": "Official Updates"
+    }
+   ]
+  },
+  {
+   "id": "doi:10.21203/rs.3.rs-11838394/v1",
+   "title": "硫介导电解质工程抑制全固态锂金属电池的软短路",
+   "title_en": "Sulfur-mediated Electrolyte Engineering for Suppressing Soft Short in All-Solid-State Lithium Metal Batteries",
+   "summary": "这篇预印本提出含硫复合电解质，通过结构致密化、电子绝缘和化学钝化协同抑制硫化物全固态锂金属电池的软短路。作者用 ZEISS Xradia Versa 520（80 kV，体素 2.52 μm）采集 X 射线计算机断层（XCT）数据，图像处理和分割在 Dragonfly 软件中完成。XCT 对比循环前后的电解质片：SE-0S 在发生软短路后低衰减区域明显增多，而夹层结构中的 SE-20S 中间层低衰减区域明显更少，与锂积累和结构退化减少相一致。",
+   "summary_en": "This preprint proposes a sulfur-containing composite electrolyte that suppresses soft shorts in sulfide-based all-solid-state lithium metal batteries through structural densification, electronic insulation and chemical passivation. X-ray computed tomography (XCT) data were collected on a ZEISS Xradia Versa 520 operated at 80 kV with a voxel size of 2.52 μm, and image processing and segmentation were conducted using Dragonfly software. XCT compared electrolyte pellets before and after cycling: SE-0S showed a pronounced increase in low-attenuation regions after soft short, while the central SE-20S layer in the sandwich configuration showed substantially fewer low-attenuation regions, consistent with reduced lithium accumulation and structural degradation.",
+   "url": "https://www.researchsquare.com/article/rs-11838394/v1",
+   "doi": "10.21203/rs.3.rs-11838394/v1",
+   "date": "2026-12-24",
+   "digest_date": "2026-12-25",
+   "digest_page": "news/2026-12-25.html",
+   "source": "Research Square（预印本）",
+   "source_en": "Research Square (preprint)",
+   "category": "学术论文",
+   "category_en": "Research paper",
+   "tags": [
+    "XCT",
+    "全固态电池",
+    "三维分割"
+   ],
+   "tags_en": [
+    "XCT",
+    "All-solid-state batteries",
+    "3D segmentation"
+   ],
+   "topics": [
+    {
+     "key": "materials-manufacturing",
+     "zh": "材料与制造",
+     "en": "Materials & Manufacturing"
+    }
+   ]
+  },
+  {
+   "id": "url:https://comet.tech/dragonfly/blog/dragonfly-3d-world-2027-maintenance-release",
+   "title": "Dragonfly 3D World 2027 维护版本现已发布",
+   "title_en": "Dragonfly 3D World 2027 Maintenance Release Now Available",
+   "summary": "Comet Technologies Canada 于 2026 年 12 月 23 日发布 Dragonfly 3D World 2027 维护版本。更新提升了处理 4D 数据集、使用 Adaptive Gaussian 画笔和导出图像时的稳定性，改进了大体积 TIFF 导入和浮点图像的自动窗宽窗位，并提高了生成 Sensor3D 模型以及应用旧版 3D World 训练模型时的可靠性。此外还改进了会话文件中 Caliper 标注的保存、浮动说明控件、学术用户的截图导出，以及各界面语言下的动画播放。正在使用 2025 或 2027 的用户可在软件中选择 Check for Updates 安装。",
+   "summary_en": "On December 23, 2026, Comet Technologies Canada released a maintenance update for Dragonfly 3D World 2027. It improves stability when working with 4D datasets, using the Adaptive Gaussian brush and exporting images, refines large TIFF imports and automatic window leveling for floating-point image data, and improves reliability when generating Sensor3D models and applying models trained in earlier versions of 3D World. It also updates saving of Caliper annotations in session files, floating caption controls, screenshot exports for academic users, and animation playback across interface languages. Users of 2025 or 2027 can install it from Check for Updates in the software.",
+   "url": "https://comet.tech/dragonfly/blog/dragonfly-3d-world-2027-maintenance-release",
+   "doi": null,
+   "date": "2026-12-23",
+   "digest_date": "2026-12-25",
+   "digest_page": "news/2026-12-25.html",
+   "source": "Dragonfly 官方博客（Comet Technologies Canada）",
+   "source_en": "Dragonfly official blog (Comet Technologies Canada)",
+   "category": "版本发布",
+   "category_en": "Release",
+   "tags": [
+    "维护版本",
+    "2027",
+    "稳定性"
+   ],
+   "tags_en": [
+    "Maintenance release",
+    "2027",
+    "Stability"
+   ],
+   "topics": [
+    {
+     "key": "ai-deep-learning",
+     "zh": "AI 与深度学习",
+     "en": "AI & Deep Learning"
+    },
+    {
+     "key": "releases-features",
+     "zh": "版本与功能",
+     "en": "Releases & Features"
+    },
+    {
+     "key": "official",
+     "zh": "官方动态",
+     "en": "Official Updates"
+    }
+   ]
+  },
   {
    "id": "doi:10.7554/elife.107316",
    "title": "ATG2A 在自噬体形成过程中与 RAB1A 和 ARFGAP1 阳性膜相互作用",
