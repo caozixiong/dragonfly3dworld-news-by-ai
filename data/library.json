@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-28",
  "site": "Dragonfly 3D World News",
- "count": 154,
+ "count": 155,
  "topics": [
   {
    "key": "life-sciences",
@@ -45,6 +45,49 @@
   }
  ],
  "entries": [
+  {
+   "id": "doi:10.3390/microplastics5040250",
+   "title": "在可生物降解塑料聚乳酸上生长会改变藤壶（Amphibalanus amphitrite）的壳与黏附形态",
+   "title_en": "Growth on a Biodegradable Plastic, Polylactic Acid, Alters Barnacle (Amphibalanus amphitrite) Shell and Adhesive Morphology",
+   "summary": "杜克大学等团队研究可生物降解塑料聚乳酸（PLA）对纹藤壶 Amphibalanus amphitrite 的影响：检测 PLA 浸出液对无节幼体的急性毒性，并让幼体和成体在实验室中分别于 PLA 与玻璃上生长。藤壶用 Nikon XTH 225 ST 做显微 CT，原始 TIFF 导入 Dragonfly Pro（Object Research Systems，2024.1 和 2025.1 版）。作者用二维和三维分割工具把壳从基底中分出，生成经一次拉普拉斯平滑的归一化厚度网格，并在软件中计算壳体积、表面积和平均厚度；还用三维直接体渲染观察壳内较致密的区域，并用正交投影截图做波动不对称分析。结果显示，在粗糙 PLA 上生长的壳更薄、体积更小，但外形和双侧组织大体不变。",
+   "summary_en": "Researchers led by Duke University studied how the biodegradable plastic polylactic acid (PLA) affects the barnacle Amphibalanus amphitrite, testing the acute toxicity of PLA leachates to nauplii and growing juveniles and adults on PLA and glass in the laboratory. Barnacles were scanned by micro-CT on a Nikon XTH 225 ST, and the raw TIFF files were imported into Dragonfly Pro (Object Research Systems, versions 2024.1 and 2025.1). The shell was isolated from the substrate with 2D and 3D segmentation tools, a normalized thickness mesh was generated with one iteration of Laplacian smoothing, and shell volume, surface area and mean thickness were calculated in the software; 3D direct volume rendering was used to inspect denser regions inside the shell, and orthographic screenshots supported the fluctuating asymmetry analysis. On rough PLA, shells were thinner and smaller in volume, while external shape and bilateral organization remained largely unchanged.",
+   "url": "https://www.mdpi.com/2673-8929/5/4/250",
+   "doi": "10.3390/microplastics5040250",
+   "date": "2026-12-11",
+   "digest_date": "2026-12-28",
+   "digest_page": "news/2026-12-28.html",
+   "source": "Microplastics (MDPI)",
+   "source_en": "Microplastics (MDPI)",
+   "category": "学术论文",
+   "category_en": "Research paper",
+   "tags": [
+    "微CT",
+    "藤壶",
+    "聚乳酸"
+   ],
+   "tags_en": [
+    "Micro-CT",
+    "Barnacles",
+    "Polylactic acid"
+   ],
+   "topics": [
+    {
+     "key": "life-sciences",
+     "zh": "生命科学",
+     "en": "Life Sciences"
+    },
+    {
+     "key": "metrology-inspection",
+     "zh": "计量与检测",
+     "en": "Metrology & Inspection"
+    },
+    {
+     "key": "releases-features",
+     "zh": "版本与功能",
+     "en": "Releases & Features"
+    }
+   ]
+  },
   {
    "id": "url:https://comet.tech/dragonfly/blog/dragonfly-2026-year-in-review",
    "title": "2026 年的 Dragonfly：庆祝十年创新并展望未来",
