@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "site": "Dragonfly 3D World News",
- "count": 162,
+ "count": 163,
  "topics": [
   {
    "key": "life-sciences",
@@ -45,6 +45,49 @@
   }
  ],
  "entries": [
+  {
+   "id": "doi:10.21203/rs.3.rs-11838564/v1",
+   "title": "颗粒分布与围压耦合作用下高氯酸钾（KP）基复合点火药的燃烧特性",
+   "title_en": "Combustion characteristics of potassium perchlorate (KP)-based composite energizer under coupled effect of particle distribution and confining pressure",
+   "summary": "中南大学团队用高分辨率显微 CT（SkyScan 1172）表征压装 KP 基复合点火药样品，分析 KP 颗粒的形貌和粒径分布。文中说明，从多个角度采集样品的投影图像后，用 Dragonfly 软件把这些连续投影图像重建为三维数据，由此得到 KP 颗粒的实际微观结构；随后经中值滤波、Sobel 边缘检测和三维连通域标记，共识别出 1871 个颗粒。作者据此建立包含预混火焰和扩散火焰的微尺度燃烧模型，并结合 0–10 MPa 围压下的可视化燃烧试验，分析围压与颗粒微观结构对燃烧的耦合影响。正文只写了「Dragonfly software」，没有注明版本或厂商。",
+   "summary_en": "A Central South University team characterized a pressed KP-based composite energizer sample with high-resolution micro-CT (SkyScan 1172) to study the morphology and particle size distribution of the KP particles. The paper states that projection images of the sample were collected at multiple angles and that the sequential projection images were then reconstructed in three dimensions using Dragonfly software, yielding the actual microstructure of the KP particles; after median filtering, Sobel edge detection and 3D connected component labeling, 1871 individual particles were identified. On this basis the authors built a microscale combustion model including premixed and diffusion flames and, together with visualized combustion tests under confining pressures of 0–10 MPa, analyzed the coupled effect of confining pressure and particle microstructure on combustion. The text says only “Dragonfly software”, without a version or vendor.",
+   "url": "https://www.researchsquare.com/article/rs-11838564/v1",
+   "doi": "10.21203/rs.3.rs-11838564/v1",
+   "date": "2026-12-11",
+   "digest_date": "2026-12-31",
+   "digest_page": "news/2026-12-31.html",
+   "source": "Research Square（预印本）",
+   "source_en": "Research Square (preprint)",
+   "category": "学术论文",
+   "category_en": "Research paper",
+   "tags": [
+    "显微CT",
+    "三维重建",
+    "燃烧"
+   ],
+   "tags_en": [
+    "Micro-CT",
+    "3D reconstruction",
+    "Combustion"
+   ],
+   "topics": [
+    {
+     "key": "life-sciences",
+     "zh": "生命科学",
+     "en": "Life Sciences"
+    },
+    {
+     "key": "metrology-inspection",
+     "zh": "计量与检测",
+     "en": "Metrology & Inspection"
+    },
+    {
+     "key": "releases-features",
+     "zh": "版本与功能",
+     "en": "Releases & Features"
+    }
+   ]
+  },
   {
    "id": "doi:10.64898/2026.12.14.774004",
    "title": "用于分析非模式脊椎动物胚胎发育的显微 CT 与基因分型一体化流程",
