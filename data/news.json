@@ -1,6 +1,59 @@
 {
   "days": [
     {
+      "date": "2027-01-01",
+      "count": 2,
+      "page": "news/2027-01-01.html",
+      "items": [
+        {
+          "title": "低密度 OCC 基泡沫成形纤维材料的制备与表征：α-烯烃磺酸盐浓度的影响",
+          "title_en": "Preparation and Characterization of Low-Density OCC-Based Foam-Formed Fibrous Materials: Effect of Alpha-Olefin Sulfonate Concentration",
+          "url": "https://doi.org/10.7584/jktappi.2026.12.58.6.150",
+          "doi": "10.7584/jktappi.2026.12.58.6.150",
+          "source": "Journal of Korea TAPPI",
+          "source_en": "Journal of Korea TAPPI",
+          "date": "2026-12-30",
+          "category": "学术论文",
+          "category_en": "Research paper",
+          "summary": "这项研究用泡沫成形法把旧瓦楞纸箱（OCC）制成低密度纤维材料，并考察 α-烯烃磺酸盐（AOS）浓度对湿泡沫以及成品结构和压缩性能的影响。样品用 micro-CT（SKYSCAN 1273，体素约 50 µm）扫描，图像分析使用 Dragonfly 3D World 2025.1（Build 2081，Comet Technologies Canada Inc.）。作者按灰度做手动阈值分割，把灰度 105 到 254 的体素归为固相；再用 Dragonfly 的 Volume Thickness Map 功能，把局部孔径定义为孔隙相内能完全容纳的最大球的直径。显微 CT 显示，沿厚度方向的局部密度估计呈 U 形，表面较密、内部较疏。",
+          "summary_en": "This study produced low-density fibrous materials from old corrugated containers (OCC) by foam forming and examined how alpha-olefin sulfonate (AOS) concentration affects the wet foam and the structure and compressive properties of the resulting materials. Specimens were scanned by micro-CT (SKYSCAN 1273, voxel size about 50 µm), and image analysis was performed in Dragonfly 3D World 2025.1 (Build 2081; Comet Technologies Canada Inc.). The solid and pore phases were separated by manual grayscale thresholding, with voxels from 105 to 254 classified as solid. Using the Volume Thickness Map function in Dragonfly, the local pore diameter was taken as the diameter of the largest sphere that fit entirely within the pore phase. Micro-CT showed U-shaped through-thickness profiles of estimated local density, with denser surfaces and a lower-density interior.",
+          "tags": [
+            "泡沫成形",
+            "显微CT",
+            "孔径分析"
+          ],
+          "tags_en": [
+            "Foam forming",
+            "Micro-CT",
+            "Pore size analysis"
+          ]
+        },
+        {
+          "title": "压实方法对热带残积土孔隙结构的影响：基于 X 射线显微断层扫描与压汞法的三维分析",
+          "title_en": "Effect of compaction method on pore structure of a residual tropical soil: a 3D analysis using X-ray microtomography and mercury intrusion porosimetry",
+          "url": "https://doi.org/10.28927/sr.2027.000226",
+          "doi": "10.28927/sr.2027.000226",
+          "source": "Soils and Rocks",
+          "source_en": "Soils and Rocks",
+          "date": "2026-12-30",
+          "category": "学术论文",
+          "category_en": "Research paper",
+          "summary": "这篇论文用压汞法（MIP）和 X 射线显微 CT，比较动力压实与静力压实对高风化热带残积土孔隙结构的影响，考察孔隙率、孔径、连通性、形状和迂曲度。文中写明，重建后的图像除了非局部均值滤波之外，都在 Dragonfly 3D World 2024.1 中处理；非局部均值滤波是在 ImageJ 中完成的。由于直方图只有两个峰，简单阈值难以分开孔隙、基质和铁氧化物，作者用 Dragonfly 中基于随机森林的机器学习工具完成三类分割，并在 Dragonfly 中计算孔隙的等效直径，再分析连通性。研究认为，在控制含水率和干密度的前提下，动力压实可以达到与静力压实相近的平均孔隙率，但要再现孔径分布和连通性需要更大的样品。",
+          "summary_en": "This paper uses mercury intrusion porosimetry (MIP) and X-ray micro-CT to compare dynamic and static compaction of a highly weathered residual tropical soil, looking at porosity, pore size, connectivity, shape and tortuosity. The text says that after reconstruction the images were processed, except for non-local means filtering, in Dragonfly 3D World 2024.1; the non-local means filtering was done in ImageJ. Because the histograms showed only two peaks, simple thresholding could not separate pores, matrix and iron oxides, so a Random Forest model in Dragonfly’s machine-learning tool was trained to segment the three classes. Equivalent diameter was calculated in Dragonfly, and connectivity was then analysed. The study finds that dynamic compaction can match the average porosity of statically compacted specimens if water content and dry density are controlled, but larger samples are needed to replicate pore distribution and connectivity.",
+          "tags": [
+            "土壤孔隙",
+            "显微CT",
+            "机器学习分割"
+          ],
+          "tags_en": [
+            "Soil pores",
+            "Micro-CT",
+            "Machine-learning segmentation"
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-31",
       "count": 1,
       "page": "news/2026-12-31.html",
@@ -3908,5 +3961,5 @@
     }
   ],
   "site": "Dragonfly 3D World News",
-  "updated": "2026-12-31"
+  "updated": "2027-01-01"
 }
